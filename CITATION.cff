@@ -6,6 +6,7 @@ authors:
     given-names: "M. Talha"
     affiliation: "Department of Computer Engineering, İstanbul Ticaret University, İstanbul, Türkiye"
     email: "talhakkas@gmail.com"
+    orcid: "https://orcid.org/0009-0002-2248-677X"
 license: MIT
 repository-code: "https://github.com/TalhaAkkas/network-contamination"
 doi: "10.5281/zenodo.25244417"
