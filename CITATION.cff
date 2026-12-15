@@ -7,7 +7,10 @@ authors:
     affiliation: "Department of Computer Engineering, İstanbul Ticaret University, İstanbul, Türkiye"
     email: "talhakkas@gmail.com"
 license: MIT
-repository-code: "https://github.com/OWNER/network-contamination"
+repository-code: "https://github.com/TalhaAkkas/network-contamination"
+doi: "10.5281/zenodo.25244417"
+version: "v0.1"
+date-released: "2026-12-15"
 preferred-citation:
   type: unpublished
   title: "Network Contamination: Copy Time and the Spread Threshold of Self-Replicating AI Agents"

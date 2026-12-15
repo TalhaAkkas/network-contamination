@@ -82,4 +82,5 @@ The code is under the MIT licence (`LICENSE`). The graph and the result tables a
 
 ## Citation
 
-See `CITATION.cff`.
+This repository is archived at [doi:10.5281/zenodo.25244417](https://doi.org/10.5281/zenodo.25244417)
+(release `v0.1`). See `CITATION.cff`.
