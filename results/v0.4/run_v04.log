@@ -1,0 +1,288 @@
+[bandwidth] 64 conditions, 19200 runs on 4 worker(s)
+[bandwidth] 384/19200 runs  elapsed 0.2 min  remaining ~10.0 min
+[bandwidth] 768/19200 runs  elapsed 0.4 min  remaining ~10.6 min
+[bandwidth] 1152/19200 runs  elapsed 0.8 min  remaining ~11.9 min
+[bandwidth] 1536/19200 runs  elapsed 1.0 min  remaining ~11.2 min
+[bandwidth] 1920/19200 runs  elapsed 1.2 min  remaining ~10.5 min
+[bandwidth] 2304/19200 runs  elapsed 1.3 min  remaining ~9.3 min
+[bandwidth] 2688/19200 runs  elapsed 1.4 min  remaining ~8.4 min
+[bandwidth] 3072/19200 runs  elapsed 1.4 min  remaining ~7.3 min
+[bandwidth] 3456/19200 runs  elapsed 1.4 min  remaining ~6.5 min
+[bandwidth] 3840/19200 runs  elapsed 1.6 min  remaining ~6.3 min
+[bandwidth] 4224/19200 runs  elapsed 1.8 min  remaining ~6.3 min
+[bandwidth] 4608/19200 runs  elapsed 1.9 min  remaining ~6.1 min
+[bandwidth] 4992/19200 runs  elapsed 2.1 min  remaining ~5.8 min
+[bandwidth] 5376/19200 runs  elapsed 2.2 min  remaining ~5.7 min
+[bandwidth] 5760/19200 runs  elapsed 2.3 min  remaining ~5.3 min
+[bandwidth] 6144/19200 runs  elapsed 2.3 min  remaining ~4.9 min
+[bandwidth] 6528/19200 runs  elapsed 2.4 min  remaining ~4.6 min
+[bandwidth] 6912/19200 runs  elapsed 2.4 min  remaining ~4.3 min
+[bandwidth] 7296/19200 runs  elapsed 2.5 min  remaining ~4.0 min
+[bandwidth] 7680/19200 runs  elapsed 2.7 min  remaining ~4.0 min
+[bandwidth] 8064/19200 runs  elapsed 2.8 min  remaining ~3.9 min
+[bandwidth] 8448/19200 runs  elapsed 2.9 min  remaining ~3.7 min
+[bandwidth] 8832/19200 runs  elapsed 3.1 min  remaining ~3.6 min
+[bandwidth] 9216/19200 runs  elapsed 3.2 min  remaining ~3.4 min
+[bandwidth] 9600/19200 runs  elapsed 3.2 min  remaining ~3.2 min
+[bandwidth] 9984/19200 runs  elapsed 3.3 min  remaining ~3.0 min
+[bandwidth] 10368/19200 runs  elapsed 3.3 min  remaining ~2.8 min
+[bandwidth] 10752/19200 runs  elapsed 3.3 min  remaining ~2.6 min
+[bandwidth] 11136/19200 runs  elapsed 3.5 min  remaining ~2.6 min
+[bandwidth] 11520/19200 runs  elapsed 3.7 min  remaining ~2.5 min
+[bandwidth] 11904/19200 runs  elapsed 3.8 min  remaining ~2.3 min
+[bandwidth] 12288/19200 runs  elapsed 3.9 min  remaining ~2.2 min
+[bandwidth] 12672/19200 runs  elapsed 4.0 min  remaining ~2.1 min
+[bandwidth] 13056/19200 runs  elapsed 4.1 min  remaining ~1.9 min
+[bandwidth] 13440/19200 runs  elapsed 4.1 min  remaining ~1.8 min
+[bandwidth] 13824/19200 runs  elapsed 4.2 min  remaining ~1.6 min
+[bandwidth] 14208/19200 runs  elapsed 4.2 min  remaining ~1.5 min
+[bandwidth] 14592/19200 runs  elapsed 4.3 min  remaining ~1.4 min
+[bandwidth] 14976/19200 runs  elapsed 4.5 min  remaining ~1.3 min
+[bandwidth] 15360/19200 runs  elapsed 4.7 min  remaining ~1.2 min
+[bandwidth] 15744/19200 runs  elapsed 4.8 min  remaining ~1.0 min
+[bandwidth] 16128/19200 runs  elapsed 4.9 min  remaining ~0.9 min
+[bandwidth] 16512/19200 runs  elapsed 5.0 min  remaining ~0.8 min
+[bandwidth] 16896/19200 runs  elapsed 5.1 min  remaining ~0.7 min
+[bandwidth] 17280/19200 runs  elapsed 5.3 min  remaining ~0.6 min
+[bandwidth] 17664/19200 runs  elapsed 5.4 min  remaining ~0.5 min
+[bandwidth] 18048/19200 runs  elapsed 5.5 min  remaining ~0.4 min
+[bandwidth] 18432/19200 runs  elapsed 5.6 min  remaining ~0.2 min
+[bandwidth] 18816/19200 runs  elapsed 5.7 min  remaining ~0.1 min
+[bandwidth] 19200/19200 runs  elapsed 5.7 min  remaining ~0.0 min
+[bandwidth] done in 5.7 min
+[gridind] 48 conditions, 14400 runs on 4 worker(s)
+[gridind] 288/14400 runs  elapsed 0.3 min  remaining ~15.9 min
+[gridind] 576/14400 runs  elapsed 0.7 min  remaining ~15.6 min
+[gridind] 864/14400 runs  elapsed 1.0 min  remaining ~15.2 min
+[gridind] 1152/14400 runs  elapsed 1.2 min  remaining ~14.1 min
+[gridind] 1440/14400 runs  elapsed 1.3 min  remaining ~12.0 min
+[gridind] 1728/14400 runs  elapsed 1.4 min  remaining ~10.2 min
+[gridind] 2016/14400 runs  elapsed 1.6 min  remaining ~9.6 min
+[gridind] 2304/14400 runs  elapsed 1.8 min  remaining ~9.3 min
+[gridind] 2592/14400 runs  elapsed 2.0 min  remaining ~8.9 min
+[gridind] 2880/14400 runs  elapsed 2.1 min  remaining ~8.3 min
+[gridind] 3168/14400 runs  elapsed 2.1 min  remaining ~7.5 min
+[gridind] 3456/14400 runs  elapsed 2.1 min  remaining ~6.8 min
+[gridind] 3744/14400 runs  elapsed 2.2 min  remaining ~6.4 min
+[gridind] 4032/14400 runs  elapsed 2.4 min  remaining ~6.1 min
+[gridind] 4320/14400 runs  elapsed 2.5 min  remaining ~5.8 min
+[gridind] 4608/14400 runs  elapsed 2.5 min  remaining ~5.3 min
+[gridind] 4896/14400 runs  elapsed 2.5 min  remaining ~4.9 min
+[gridind] 5184/14400 runs  elapsed 2.6 min  remaining ~4.6 min
+[gridind] 5472/14400 runs  elapsed 2.6 min  remaining ~4.2 min
+[gridind] 5760/14400 runs  elapsed 2.7 min  remaining ~4.0 min
+[gridind] 6048/14400 runs  elapsed 2.7 min  remaining ~3.7 min
+[gridind] 6336/14400 runs  elapsed 2.7 min  remaining ~3.5 min
+[gridind] 6624/14400 runs  elapsed 2.8 min  remaining ~3.2 min
+[gridind] 6912/14400 runs  elapsed 2.8 min  remaining ~3.0 min
+[gridind] 7200/14400 runs  elapsed 2.8 min  remaining ~2.8 min
+[gridind] 7488/14400 runs  elapsed 2.8 min  remaining ~2.6 min
+[gridind] 7776/14400 runs  elapsed 2.8 min  remaining ~2.4 min
+[gridind] 8064/14400 runs  elapsed 2.8 min  remaining ~2.2 min
+[gridind] 8352/14400 runs  elapsed 2.8 min  remaining ~2.0 min
+[gridind] 8640/14400 runs  elapsed 2.8 min  remaining ~1.9 min
+[gridind] 8928/14400 runs  elapsed 2.8 min  remaining ~1.7 min
+[gridind] 9216/14400 runs  elapsed 2.9 min  remaining ~1.6 min
+[gridind] 9504/14400 runs  elapsed 2.9 min  remaining ~1.5 min
+[gridind] 9792/14400 runs  elapsed 2.9 min  remaining ~1.4 min
+[gridind] 10080/14400 runs  elapsed 2.9 min  remaining ~1.2 min
+[gridind] 10368/14400 runs  elapsed 2.9 min  remaining ~1.1 min
+[gridind] 10656/14400 runs  elapsed 2.9 min  remaining ~1.0 min
+[gridind] 10944/14400 runs  elapsed 2.9 min  remaining ~0.9 min
+[gridind] 11232/14400 runs  elapsed 2.9 min  remaining ~0.8 min
+[gridind] 11520/14400 runs  elapsed 2.9 min  remaining ~0.7 min
+[gridind] 11808/14400 runs  elapsed 2.9 min  remaining ~0.6 min
+[gridind] 12096/14400 runs  elapsed 2.9 min  remaining ~0.6 min
+[gridind] 12384/14400 runs  elapsed 2.9 min  remaining ~0.5 min
+[gridind] 12672/14400 runs  elapsed 2.9 min  remaining ~0.4 min
+[gridind] 12960/14400 runs  elapsed 2.9 min  remaining ~0.3 min
+[gridind] 13248/14400 runs  elapsed 2.9 min  remaining ~0.3 min
+[gridind] 13536/14400 runs  elapsed 2.9 min  remaining ~0.2 min
+[gridind] 13824/14400 runs  elapsed 2.9 min  remaining ~0.1 min
+[gridind] 14112/14400 runs  elapsed 2.9 min  remaining ~0.1 min
+[gridind] 14400/14400 runs  elapsed 2.9 min  remaining ~0.0 min
+[gridind] done in 2.9 min
+[analytic] 68 conditions, 2000 isolated-network runs per type
+[analytic] 1/68  elapsed 0.3 min  remaining ~22.9 min
+[analytic] 2/68  elapsed 0.3 min  remaining ~11.3 min
+[analytic] 3/68  elapsed 3.3 min  remaining ~71.5 min
+[analytic] 4/68  elapsed 3.3 min  remaining ~52.8 min
+[analytic] 5/68  elapsed 3.3 min  remaining ~41.6 min
+[analytic] 6/68  elapsed 3.3 min  remaining ~34.1 min
+[analytic] 7/68  elapsed 3.3 min  remaining ~28.8 min
+[analytic] 8/68  elapsed 3.3 min  remaining ~24.7 min
+[analytic] 9/68  elapsed 3.3 min  remaining ~21.6 min
+[analytic] 10/68  elapsed 3.3 min  remaining ~19.1 min
+[analytic] 11/68  elapsed 3.3 min  remaining ~17.1 min
+[analytic] 12/68  elapsed 3.3 min  remaining ~15.4 min
+[analytic] 13/68  elapsed 3.3 min  remaining ~14.0 min
+[analytic] 14/68  elapsed 3.3 min  remaining ~12.7 min
+[analytic] 15/68  elapsed 3.3 min  remaining ~11.7 min
+[analytic] 16/68  elapsed 3.3 min  remaining ~10.7 min
+[analytic] 17/68  elapsed 3.3 min  remaining ~9.9 min
+[analytic] 18/68  elapsed 3.3 min  remaining ~9.2 min
+[analytic] 19/68  elapsed 3.3 min  remaining ~8.5 min
+[analytic] 20/68  elapsed 3.3 min  remaining ~7.9 min
+[analytic] 21/68  elapsed 3.3 min  remaining ~7.4 min
+[analytic] 22/68  elapsed 3.3 min  remaining ~6.9 min
+[analytic] 23/68  elapsed 3.3 min  remaining ~6.5 min
+[analytic] 24/68  elapsed 3.3 min  remaining ~6.0 min
+[analytic] 25/68  elapsed 3.3 min  remaining ~5.7 min
+[analytic] 26/68  elapsed 3.3 min  remaining ~5.3 min
+[analytic] 27/68  elapsed 3.3 min  remaining ~5.0 min
+[analytic] 28/68  elapsed 3.3 min  remaining ~4.7 min
+[analytic] 29/68  elapsed 3.3 min  remaining ~4.4 min
+[analytic] 30/68  elapsed 3.3 min  remaining ~4.2 min
+[analytic] 31/68  elapsed 3.3 min  remaining ~3.9 min
+[analytic] 32/68  elapsed 3.3 min  remaining ~3.7 min
+[analytic] 33/68  elapsed 3.3 min  remaining ~3.5 min
+[analytic] 34/68  elapsed 3.3 min  remaining ~3.3 min
+[analytic] 35/68  elapsed 3.6 min  remaining ~3.4 min
+[analytic] 36/68  elapsed 3.8 min  remaining ~3.4 min
+[analytic] 37/68  elapsed 4.1 min  remaining ~3.4 min
+[analytic] 38/68  elapsed 4.2 min  remaining ~3.3 min
+[analytic] 39/68  elapsed 4.3 min  remaining ~3.2 min
+[analytic] 40/68  elapsed 4.3 min  remaining ~3.0 min
+[analytic] 41/68  elapsed 4.3 min  remaining ~2.8 min
+[analytic] 42/68  elapsed 4.3 min  remaining ~2.7 min
+[analytic] 43/68  elapsed 4.3 min  remaining ~2.5 min
+[analytic] 44/68  elapsed 4.3 min  remaining ~2.3 min
+[analytic] 45/68  elapsed 4.3 min  remaining ~2.2 min
+[analytic] 46/68  elapsed 4.3 min  remaining ~2.1 min
+[analytic] 47/68  elapsed 4.3 min  remaining ~1.9 min
+[analytic] 48/68  elapsed 4.3 min  remaining ~1.8 min
+[analytic] 49/68  elapsed 4.3 min  remaining ~1.7 min
+[analytic] 50/68  elapsed 4.3 min  remaining ~1.5 min
+[analytic] 51/68  elapsed 4.3 min  remaining ~1.4 min
+[analytic] 52/68  elapsed 4.3 min  remaining ~1.3 min
+[analytic] 53/68  elapsed 4.3 min  remaining ~1.2 min
+[analytic] 54/68  elapsed 4.3 min  remaining ~1.1 min
+[analytic] 55/68  elapsed 4.3 min  remaining ~1.0 min
+[analytic] 56/68  elapsed 4.3 min  remaining ~0.9 min
+[analytic] 57/68  elapsed 4.3 min  remaining ~0.8 min
+[analytic] 58/68  elapsed 4.3 min  remaining ~0.7 min
+[analytic] 59/68  elapsed 4.3 min  remaining ~0.7 min
+[analytic] 60/68  elapsed 4.3 min  remaining ~0.6 min
+[analytic] 61/68  elapsed 4.3 min  remaining ~0.5 min
+[analytic] 62/68  elapsed 4.3 min  remaining ~0.4 min
+[analytic] 63/68  elapsed 4.3 min  remaining ~0.3 min
+[analytic] 64/68  elapsed 4.3 min  remaining ~0.3 min
+[analytic] 65/68  elapsed 4.3 min  remaining ~0.2 min
+[analytic] 66/68  elapsed 4.3 min  remaining ~0.1 min
+[analytic] 67/68  elapsed 4.3 min  remaining ~0.1 min
+[analytic] 68/68  elapsed 4.3 min  remaining ~0.0 min
+[analytic] 30 conditions, 1000 isolated-network runs per type
+[analytic] 1/30  elapsed 0.2 min  remaining ~6.0 min
+[analytic] 2/30  elapsed 0.2 min  remaining ~2.9 min
+[analytic] 3/30  elapsed 0.2 min  remaining ~1.9 min
+[analytic] 4/30  elapsed 0.2 min  remaining ~1.4 min
+[analytic] 5/30  elapsed 0.2 min  remaining ~1.0 min
+[analytic] 6/30  elapsed 0.2 min  remaining ~0.8 min
+[analytic] 7/30  elapsed 0.4 min  remaining ~1.4 min
+[analytic] 8/30  elapsed 0.4 min  remaining ~1.2 min
+[analytic] 9/30  elapsed 0.4 min  remaining ~1.0 min
+[analytic] 10/30  elapsed 0.6 min  remaining ~1.2 min
+[analytic] 11/30  elapsed 0.6 min  remaining ~1.1 min
+[analytic] 12/30  elapsed 0.6 min  remaining ~0.9 min
+[analytic] 13/30  elapsed 0.6 min  remaining ~0.8 min
+[analytic] 14/30  elapsed 0.6 min  remaining ~0.7 min
+[analytic] 15/30  elapsed 0.6 min  remaining ~0.6 min
+[analytic] 16/30  elapsed 0.7 min  remaining ~0.6 min
+[analytic] 17/30  elapsed 0.7 min  remaining ~0.5 min
+[analytic] 18/30  elapsed 0.7 min  remaining ~0.4 min
+[analytic] 19/30  elapsed 0.8 min  remaining ~0.5 min
+[analytic] 20/30  elapsed 0.8 min  remaining ~0.4 min
+[analytic] 21/30  elapsed 0.8 min  remaining ~0.3 min
+[analytic] 22/30  elapsed 0.9 min  remaining ~0.3 min
+[analytic] 23/30  elapsed 0.9 min  remaining ~0.3 min
+[analytic] 24/30  elapsed 0.9 min  remaining ~0.2 min
+[analytic] 25/30  elapsed 1.0 min  remaining ~0.2 min
+[analytic] 26/30  elapsed 1.0 min  remaining ~0.2 min
+[analytic] 27/30  elapsed 1.0 min  remaining ~0.1 min
+[analytic] 28/30  elapsed 1.1 min  remaining ~0.1 min
+[analytic] 29/30  elapsed 1.1 min  remaining ~0.0 min
+[analytic] 30/30  elapsed 1.1 min  remaining ~0.0 min
+[analytic] 48 conditions, 1000 isolated-network runs per type
+[analytic] 1/48  elapsed 0.2 min  remaining ~9.4 min
+[analytic] 2/48  elapsed 0.2 min  remaining ~4.6 min
+[analytic] 3/48  elapsed 0.2 min  remaining ~3.0 min
+[analytic] 4/48  elapsed 0.2 min  remaining ~2.2 min
+[analytic] 5/48  elapsed 0.4 min  remaining ~3.2 min
+[analytic] 6/48  elapsed 0.4 min  remaining ~2.6 min
+[analytic] 7/48  elapsed 0.4 min  remaining ~2.2 min
+[analytic] 8/48  elapsed 0.4 min  remaining ~1.9 min
+[analytic] 9/48  elapsed 0.4 min  remaining ~1.9 min
+[analytic] 10/48  elapsed 0.4 min  remaining ~1.6 min
+[analytic] 11/48  elapsed 0.5 min  remaining ~1.6 min
+[analytic] 12/48  elapsed 0.5 min  remaining ~1.4 min
+[analytic] 13/48  elapsed 0.5 min  remaining ~1.4 min
+[analytic] 14/48  elapsed 0.5 min  remaining ~1.3 min
+[analytic] 15/48  elapsed 0.6 min  remaining ~1.2 min
+[analytic] 16/48  elapsed 0.6 min  remaining ~1.1 min
+[analytic] 17/48  elapsed 0.6 min  remaining ~1.1 min
+[analytic] 18/48  elapsed 0.6 min  remaining ~1.0 min
+[analytic] 19/48  elapsed 0.6 min  remaining ~1.0 min
+[analytic] 20/48  elapsed 0.6 min  remaining ~0.9 min
+[analytic] 21/48  elapsed 0.7 min  remaining ~0.9 min
+[analytic] 22/48  elapsed 0.7 min  remaining ~0.8 min
+[analytic] 23/48  elapsed 0.7 min  remaining ~0.8 min
+[analytic] 24/48  elapsed 0.7 min  remaining ~0.7 min
+[analytic] 25/48  elapsed 0.8 min  remaining ~0.7 min
+[analytic] 26/48  elapsed 0.8 min  remaining ~0.6 min
+[analytic] 27/48  elapsed 0.8 min  remaining ~0.6 min
+[analytic] 28/48  elapsed 0.8 min  remaining ~0.6 min
+[analytic] 29/48  elapsed 0.8 min  remaining ~0.5 min
+[analytic] 30/48  elapsed 0.8 min  remaining ~0.5 min
+[analytic] 31/48  elapsed 0.8 min  remaining ~0.5 min
+[analytic] 32/48  elapsed 0.8 min  remaining ~0.4 min
+[analytic] 33/48  elapsed 0.9 min  remaining ~0.4 min
+[analytic] 34/48  elapsed 0.9 min  remaining ~0.4 min
+[analytic] 35/48  elapsed 0.9 min  remaining ~0.3 min
+[analytic] 36/48  elapsed 0.9 min  remaining ~0.3 min
+[analytic] 37/48  elapsed 0.9 min  remaining ~0.3 min
+[analytic] 38/48  elapsed 0.9 min  remaining ~0.2 min
+[analytic] 39/48  elapsed 1.0 min  remaining ~0.2 min
+[analytic] 40/48  elapsed 1.0 min  remaining ~0.2 min
+[analytic] 41/48  elapsed 1.0 min  remaining ~0.2 min
+[analytic] 42/48  elapsed 1.0 min  remaining ~0.1 min
+[analytic] 43/48  elapsed 1.0 min  remaining ~0.1 min
+[analytic] 44/48  elapsed 1.0 min  remaining ~0.1 min
+[analytic] 45/48  elapsed 1.1 min  remaining ~0.1 min
+[analytic] 46/48  elapsed 1.1 min  remaining ~0.0 min
+[analytic] 47/48  elapsed 1.1 min  remaining ~0.0 min
+[analytic] 48/48  elapsed 1.1 min  remaining ~0.0 min
+Theorem 4, fixed copy time   beta=2 delta=0.1 eps=0.5 tau=1.5 theta=0     MC    9.4115 +- 0.0494   formula    9.4473   z  -0.73  
+Theorem 4, fixed copy time   beta=2 delta=0.1 eps=0.5 tau=1.5 theta=1     MC    8.1538 +- 0.0494   formula    8.1314   z   0.45  
+Theorem 4, fixed copy time   beta=1 delta=0.05 eps=0.2 tau=6 theta=0      MC    6.0027 +- 0.0327   formula    6.0239   z  -0.65  
+Theorem 4, fixed copy time   beta=1 delta=0.05 eps=0.2 tau=6 theta=1      MC    4.4377 +- 0.0307   formula    4.4626   z  -0.81  
+Theorem 4, fixed copy time   beta=3 delta=0.2 eps=0 tau=2 theta=0         MC   14.9487 +- 0.0774   formula   15.0000   z  -0.66  
+Theorem 4, fixed copy time   beta=3 delta=0.2 eps=0 tau=2 theta=1         MC   10.0317 +- 0.0727   formula   10.0548   z  -0.32  
+Theorem 5, source-dependent  beta=2 delta=0.1 eps=0.5 nu=0.25 tau=1.5     MC   13.9625 +- 0.0935   formula   13.8939   z   0.73  
+Theorem 5, source-dependent  beta=1 delta=0.05 eps=0.2 nu=1.0 tau=6       MC   14.0909 +- 0.0967   formula   13.9935   z   1.01  
+Theorem 5, source-dependent  beta=3 delta=0.2 eps=1.0 nu=0.5 tau=2        MC    5.7229 +- 0.0553   formula    5.6781   z   0.81  
+Theorem 5, self-contained    beta=2 delta=0.1 eps=0.5 nu=0.25 tau=1.5     MC   19.6861 +- 0.1013   formula   20.0000   z  -3.10  
+Theorem 6(ii), serial        beta=2 delta=0.1 eps=0.5 tau=1.5             MC    2.7340 +- 0.0130   formula    2.7304   z   0.28  bound 6.1792; MC below bound: True
+Theorem 6(ii), serial        beta=5 delta=0.05 eps=0 tau=10               MC    1.4953 +- 0.0079   formula    1.5033   z  -1.02  bound 1.5415; MC below bound: True
+Theorem 6(ii), serial        beta=50 delta=0.1 eps=0.2 tau=3              MC    2.0412 +- 0.0101   formula    2.0348   z   0.64  bound 2.8583; MC below bound: True
+Theorem 6(ii), serial        beta=1 delta=0.3 eps=0 tau=4                 MC    0.3057 +- 0.0026   formula    0.3016   z   1.61  bound 0.4310; MC below bound: True
+Theorem 6(ii), serial        beta=500 delta=0.1 eps=0 tau=3               MC    2.8427 +- 0.0135   formula    2.8561   z  -0.99  bound 2.8583; MC below bound: True
+Serial and resumable         beta=2 delta=0.1 eps=0.5 nu=0.25 tau=1.5     MC    1.9529 +- 0.0098   formula    1.9552   z  -0.23  bound 6.1792; MC below bound: True
+Serial and resumable         beta=50 delta=0.1 eps=0.2 nu=0.5 tau=3       MC    2.0054 +- 0.0100   formula    2.0210   z  -1.57  bound 2.8583; MC below bound: True
+Equation (25), three types   copies from type 1 into type 1               MC    2.4294 +- 0.0118   formula    2.4489   z  -1.65  
+Equation (25), three types   copies from type 1 into type 2               MC    0.5196 +- 0.0036   formula    0.5231   z  -0.97  
+Equation (25), three types   copies from type 1 into type 3               MC    0.0001 +- 0.0000   formula    0.0002   z  -2.40  
+Equation (25), three types   copies from type 2 into type 1               MC    1.4496 +- 0.0077   formula    1.4458   z   0.49  
+Equation (25), three types   copies from type 2 into type 2               MC    3.9203 +- 0.0179   formula    3.9136   z   0.37  
+Equation (25), three types   copies from type 2 into type 3               MC    1.3280 +- 0.0072   formula    1.3255   z   0.34  
+Equation (25), three types   copies from type 3 into type 1               MC    0.0410 +- 0.0008   formula    0.0409   z   0.13  
+Equation (25), three types   copies from type 3 into type 2               MC    0.0806 +- 0.0012   formula    0.0819   z  -1.01  
+Equation (25), three types   copies from type 3 into type 3               MC    0.2696 +- 0.0024   formula    0.2729   z  -1.40  
+Copies = attempts x success  baseline, M0, origin network                 MC   25.5033 +- 0.0911   formula   25.5983   z  -1.04  z from paired differences
+Copies = attempts x success  baseline, M1, origin network                 MC   24.9420 +- 0.0898   formula   25.0308   z  -0.99  z from paired differences
+Copies = attempts x success  baseline, M2, origin network                 MC   23.7473 +- 0.0893   formula   23.7475   z  -0.00  z from paired differences
+Copies = attempts x success  m_delta=3, eta=0.02, M0, origin network      MC    4.1750 +- 0.0357   formula    4.1206   z   1.53  z from paired differences
+Copies = attempts x success  m_delta=3, eta=0.02, M1, origin network      MC    2.7000 +- 0.0292   formula    2.6592   z   1.40  z from paired differences
+Copies = attempts x success  m_delta=3, eta=0.02, M2, origin network      MC    1.7593 +- 0.0242   formula    1.7473   z   0.50  z from paired differences
+formula checks: 32 cases; |z| > 3 in 1; largest |z| 3.10
+endemic equilibrium: 1600 of 1600 solutions within 1e-6 of the equilibrium; largest distance 3.24e-11
+ALL DONE

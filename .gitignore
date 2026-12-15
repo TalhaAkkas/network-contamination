@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+sim_out/
+sim_out_v0*/
+results-new/
+gen/
+fig/
+.DS_Store

@@ -1,0 +1,1310 @@
+source,target,kind
+T1-N.0,T1-N.1,t1_mesh
+T1-N.0,T1-N.2,t1_mesh
+T1-N.0,T1-N.3,t1_mesh
+T1-N.0,T1-N.4,t1_mesh
+T1-N.0,T1-N.5,t1_mesh
+T1-N.0,T1-Eu0,t1_mesh
+T1-N.0,T1-Eu1,t1_mesh
+T1-N.0,T1-Eu2,t1_mesh
+T1-N.0,T1-Eu3,t1_mesh
+T1-N.0,T1-Eu4,t1_mesh
+T1-N.0,T1-Eu5,t1_mesh
+T1-N.0,T1-Ea0,t1_mesh
+T1-N.0,T1-Ea1,t1_mesh
+T1-N.0,T1-Ea2,t1_mesh
+T1-N.0,T2-N. 0,transit
+T1-N.0,T2-S. 1,transit
+T1-N.0,DC-H2-N. ,transit
+T1-N.1,T1-N.2,t1_mesh
+T1-N.1,T1-N.3,t1_mesh
+T1-N.1,T1-N.4,t1_mesh
+T1-N.1,T1-N.5,t1_mesh
+T1-N.1,T1-Eu0,t1_mesh
+T1-N.1,T1-Eu1,t1_mesh
+T1-N.1,T1-Eu2,t1_mesh
+T1-N.1,T1-Eu3,t1_mesh
+T1-N.1,T1-Eu4,t1_mesh
+T1-N.1,T1-Eu5,t1_mesh
+T1-N.1,T1-Ea0,t1_mesh
+T1-N.1,T1-Ea1,t1_mesh
+T1-N.1,T1-Ea2,t1_mesh
+T1-N.1,DC-H1-N. ,transit
+T1-N.1,DC-H6-N. ,transit
+T1-N.2,T1-N.3,t1_mesh
+T1-N.2,T1-N.4,t1_mesh
+T1-N.2,T1-N.5,t1_mesh
+T1-N.2,T1-Eu0,t1_mesh
+T1-N.2,T1-Eu1,t1_mesh
+T1-N.2,T1-Eu2,t1_mesh
+T1-N.2,T1-Eu3,t1_mesh
+T1-N.2,T1-Eu4,t1_mesh
+T1-N.2,T1-Eu5,t1_mesh
+T1-N.2,T1-Ea0,t1_mesh
+T1-N.2,T1-Ea1,t1_mesh
+T1-N.2,T1-Ea2,t1_mesh
+T1-N.2,T2-N. 3,transit
+T1-N.2,T2-N. 4,transit
+T1-N.2,T2-S. 0,transit
+T1-N.3,T1-N.4,t1_mesh
+T1-N.3,T1-N.5,t1_mesh
+T1-N.3,T1-Eu0,t1_mesh
+T1-N.3,T1-Eu1,t1_mesh
+T1-N.3,T1-Eu2,t1_mesh
+T1-N.3,T1-Eu3,t1_mesh
+T1-N.3,T1-Eu4,t1_mesh
+T1-N.3,T1-Eu5,t1_mesh
+T1-N.3,T1-Ea0,t1_mesh
+T1-N.3,T1-Ea1,t1_mesh
+T1-N.3,T1-Ea2,t1_mesh
+T1-N.3,T2-N. 0,transit
+T1-N.3,T2-N. 2,transit
+T1-N.3,T2-N. 3,transit
+T1-N.3,T2-S. 0,transit
+T1-N.3,T2-S. 1,transit
+T1-N.3,DC-H3-N. ,transit
+T1-N.4,T1-N.5,t1_mesh
+T1-N.4,T1-Eu0,t1_mesh
+T1-N.4,T1-Eu1,t1_mesh
+T1-N.4,T1-Eu2,t1_mesh
+T1-N.4,T1-Eu3,t1_mesh
+T1-N.4,T1-Eu4,t1_mesh
+T1-N.4,T1-Eu5,t1_mesh
+T1-N.4,T1-Ea0,t1_mesh
+T1-N.4,T1-Ea1,t1_mesh
+T1-N.4,T1-Ea2,t1_mesh
+T1-N.4,T2-N. 1,transit
+T1-N.4,T2-S. 2,transit
+T1-N.5,T1-Eu0,t1_mesh
+T1-N.5,T1-Eu1,t1_mesh
+T1-N.5,T1-Eu2,t1_mesh
+T1-N.5,T1-Eu3,t1_mesh
+T1-N.5,T1-Eu4,t1_mesh
+T1-N.5,T1-Eu5,t1_mesh
+T1-N.5,T1-Ea0,t1_mesh
+T1-N.5,T1-Ea1,t1_mesh
+T1-N.5,T1-Ea2,t1_mesh
+T1-N.5,T2-N. 1,transit
+T1-N.5,T2-N. 2,transit
+T1-N.5,T2-N. 4,transit
+T1-N.5,T2-S. 2,transit
+T1-N.5,DC-H1-S. ,transit
+T1-N.5,DC-H4-N. ,transit
+T1-Eu0,T1-Eu1,t1_mesh
+T1-Eu0,T1-Eu2,t1_mesh
+T1-Eu0,T1-Eu3,t1_mesh
+T1-Eu0,T1-Eu4,t1_mesh
+T1-Eu0,T1-Eu5,t1_mesh
+T1-Eu0,T1-Ea0,t1_mesh
+T1-Eu0,T1-Ea1,t1_mesh
+T1-Eu0,T1-Ea2,t1_mesh
+T1-Eu0,T2-Eur1,transit
+T1-Eu0,T2-Eur3,transit
+T1-Eu0,T2-Eur4,transit
+T1-Eu0,T2-Mid0,transit
+T1-Eu0,DC-H2-Eur,transit
+T1-Eu0,DC-H3-Eur,transit
+T1-Eu1,T1-Eu2,t1_mesh
+T1-Eu1,T1-Eu3,t1_mesh
+T1-Eu1,T1-Eu4,t1_mesh
+T1-Eu1,T1-Eu5,t1_mesh
+T1-Eu1,T1-Ea0,t1_mesh
+T1-Eu1,T1-Ea1,t1_mesh
+T1-Eu1,T1-Ea2,t1_mesh
+T1-Eu1,T2-Mid0,transit
+T1-Eu1,T2-Mid2,transit
+T1-Eu1,DC-H1-Eur,transit
+T1-Eu1,DC-H3-Mid,transit
+T1-Eu1,DC-H6-Mid,transit
+T1-Eu2,T1-Eu3,t1_mesh
+T1-Eu2,T1-Eu4,t1_mesh
+T1-Eu2,T1-Eu5,t1_mesh
+T1-Eu2,T1-Ea0,t1_mesh
+T1-Eu2,T1-Ea1,t1_mesh
+T1-Eu2,T1-Ea2,t1_mesh
+T1-Eu2,T2-Eur0,transit
+T1-Eu2,T2-Eur2,transit
+T1-Eu2,T2-Eur5,transit
+T1-Eu2,T2-Afr0,transit
+T1-Eu2,T2-Afr1,transit
+T1-Eu2,T2-Mid1,transit
+T1-Eu3,T1-Eu4,t1_mesh
+T1-Eu3,T1-Eu5,t1_mesh
+T1-Eu3,T1-Ea0,t1_mesh
+T1-Eu3,T1-Ea1,t1_mesh
+T1-Eu3,T1-Ea2,t1_mesh
+T1-Eu3,T2-Eur2,transit
+T1-Eu3,T2-Eur4,transit
+T1-Eu3,DC-H4-Eur,transit
+T1-Eu3,DC-H6-Eur,transit
+T1-Eu4,T1-Eu5,t1_mesh
+T1-Eu4,T1-Ea0,t1_mesh
+T1-Eu4,T1-Ea1,t1_mesh
+T1-Eu4,T1-Ea2,t1_mesh
+T1-Eu4,T2-Eur0,transit
+T1-Eu4,T2-Eur1,transit
+T1-Eu4,T2-Eur3,transit
+T1-Eu4,T2-Afr0,transit
+T1-Eu4,T2-Afr1,transit
+T1-Eu4,T2-Mid1,transit
+T1-Eu4,DC-H6-Afr,transit
+T1-Eu5,T1-Ea0,t1_mesh
+T1-Eu5,T1-Ea1,t1_mesh
+T1-Eu5,T1-Ea2,t1_mesh
+T1-Eu5,T2-Eur5,transit
+T1-Eu5,T2-Mid2,transit
+T1-Ea0,T1-Ea1,t1_mesh
+T1-Ea0,T1-Ea2,t1_mesh
+T1-Ea0,T2-Sou1,transit
+T1-Ea0,T2-Eas1,transit
+T1-Ea0,T2-Eas2,transit
+T1-Ea0,T2-Eas4,transit
+T1-Ea0,T2-SE 0,transit
+T1-Ea0,T2-SE 1,transit
+T1-Ea0,T2-SE 2,transit
+T1-Ea0,DC-H4-Eas,transit
+T1-Ea0,DC-H5-Sou,transit
+T1-Ea1,T1-Ea2,t1_mesh
+T1-Ea1,T2-Sou0,transit
+T1-Ea1,T2-Eas0,transit
+T1-Ea1,T2-Eas2,transit
+T1-Ea1,T2-Eas3,transit
+T1-Ea1,T2-SE 1,transit
+T1-Ea1,DC-H1-Eas,transit
+T1-Ea1,DC-H1-SE ,transit
+T1-Ea1,DC-H2-Eas,transit
+T1-Ea1,DC-H2-Sou,transit
+T1-Ea1,DC-H3-Eas,transit
+T1-Ea1,DC-H5-SE ,transit
+T1-Ea2,T2-Sou0,transit
+T1-Ea2,T2-Sou1,transit
+T1-Ea2,T2-Eas0,transit
+T1-Ea2,T2-Eas1,transit
+T1-Ea2,T2-Eas3,transit
+T1-Ea2,T2-Eas4,transit
+T1-Ea2,T2-SE 0,transit
+T1-Ea2,T2-SE 2,transit
+T1-Ea2,DC-H2-SE ,transit
+T1-Ea2,DC-H5-Eas,transit
+IXP-N. 0,T2-N. 3,ixp_peer
+IXP-N. 0,T2-N. 4,ixp_peer
+IXP-N. 0,DC-H1-N. ,ixp_peer
+IXP-N. 0,DC-H2-N. ,ixp_peer
+IXP-N. 0,DC-H3-N. ,ixp_peer
+IXP-N. 0,DC-H4-N. ,ixp_peer
+IXP-N. 0,DC-H6-N. ,ixp_peer
+IXP-N. 1,T2-N. 2,ixp_peer
+IXP-N. 1,T2-N. 4,ixp_peer
+IXP-N. 1,DC-H1-N. ,ixp_peer
+IXP-N. 1,DC-H2-N. ,ixp_peer
+IXP-N. 1,DC-H3-N. ,ixp_peer
+IXP-N. 1,DC-H4-N. ,ixp_peer
+IXP-N. 1,DC-H6-N. ,ixp_peer
+IXP-N. 1,ISP-C04-0,ixp_peer
+IXP-N. 2,T2-N. 0,ixp_peer
+IXP-N. 2,T2-N. 1,ixp_peer
+IXP-N. 2,T2-N. 2,ixp_peer
+IXP-N. 2,DC-H1-N. ,ixp_peer
+IXP-N. 2,DC-H2-N. ,ixp_peer
+IXP-N. 2,DC-H3-N. ,ixp_peer
+IXP-N. 2,DC-H4-N. ,ixp_peer
+IXP-N. 2,DC-H6-N. ,ixp_peer
+IXP-N. 2,ISP-C02-3,ixp_peer
+IXP-N. 2,ISP-C04-1,ixp_peer
+T2-N. 0,GW-C01-0,transit
+T2-N. 0,GW-C01-2,transit
+T2-N. 0,GW-C04-1,transit
+T2-N. 1,GW-C04-0,transit
+T2-N. 1,GW-C04-1,transit
+T2-N. 2,GW-C02-1,transit
+T2-N. 2,GW-C03-0,transit
+T2-N. 2,GW-C03-1,transit
+T2-N. 2,GW-C04-0,transit
+T2-N. 3,GW-C01-0,transit
+T2-N. 3,GW-C01-1,transit
+T2-N. 3,GW-C02-0,transit
+T2-N. 3,GW-C03-0,transit
+T2-N. 4,GW-C01-2,transit
+T2-N. 4,GW-C02-0,transit
+IXP-S. 0,T2-S. 0,ixp_peer
+IXP-S. 0,T2-S. 1,ixp_peer
+IXP-S. 0,T2-S. 2,ixp_peer
+IXP-S. 0,DC-H1-S. ,ixp_peer
+IXP-S. 0,ISP-C06-1,ixp_peer
+IXP-S. 0,ISP-C07-1,ixp_peer
+IXP-S. 0,ISP-C09-1,ixp_peer
+IXP-S. 0,ISP-C09-3,ixp_peer
+IXP-S. 1,T2-S. 0,ixp_peer
+IXP-S. 1,T2-S. 1,ixp_peer
+IXP-S. 1,DC-H1-S. ,ixp_peer
+IXP-S. 1,ISP-C05-0,ixp_peer
+IXP-S. 1,ISP-C09-0,ixp_peer
+T2-S. 0,GW-C05-0,transit
+T2-S. 0,GW-C07-0,transit
+T2-S. 0,GW-C08-0,transit
+T2-S. 0,GW-C09-0,transit
+T2-S. 1,GW-C05-1,transit
+T2-S. 1,GW-C06-0,transit
+T2-S. 1,GW-C06-1,transit
+T2-S. 1,GW-C08-1,transit
+T2-S. 1,GW-C09-0,transit
+T2-S. 2,GW-C03-0,transit
+T2-S. 2,GW-C05-0,transit
+T2-S. 2,GW-C05-1,transit
+T2-S. 2,GW-C06-1,transit
+T2-S. 2,GW-C07-0,transit
+T2-S. 2,GW-C08-1,transit
+IXP-Eur0,T2-Eur1,ixp_peer
+IXP-Eur0,DC-H1-Eur,ixp_peer
+IXP-Eur0,DC-H2-Eur,ixp_peer
+IXP-Eur0,DC-H3-Eur,ixp_peer
+IXP-Eur0,DC-H4-Eur,ixp_peer
+IXP-Eur0,DC-H6-Eur,ixp_peer
+IXP-Eur0,ISP-C10-2,ixp_peer
+IXP-Eur0,ISP-C13-1,ixp_peer
+IXP-Eur1,T2-Eur3,ixp_peer
+IXP-Eur1,T2-Eur4,ixp_peer
+IXP-Eur1,DC-H1-Eur,ixp_peer
+IXP-Eur1,DC-H2-Eur,ixp_peer
+IXP-Eur1,DC-H3-Eur,ixp_peer
+IXP-Eur1,DC-H4-Eur,ixp_peer
+IXP-Eur1,DC-H6-Eur,ixp_peer
+IXP-Eur1,ISP-C12-3,ixp_peer
+IXP-Eur2,T2-Eur0,ixp_peer
+IXP-Eur2,T2-Eur2,ixp_peer
+IXP-Eur2,T2-Eur4,ixp_peer
+IXP-Eur2,T2-Eur5,ixp_peer
+IXP-Eur2,DC-H1-Eur,ixp_peer
+IXP-Eur2,DC-H2-Eur,ixp_peer
+IXP-Eur2,DC-H3-Eur,ixp_peer
+IXP-Eur2,DC-H4-Eur,ixp_peer
+IXP-Eur2,DC-H6-Eur,ixp_peer
+IXP-Eur2,ISP-C11-1,ixp_peer
+T2-Eur1,GW-C12-0,transit
+T2-Eur1,GW-C14-1,transit
+T2-Eur2,GW-C13-2,transit
+T2-Eur2,GW-C15-0,transit
+T2-Eur3,GW-C12-0,transit
+T2-Eur3,GW-C13-1,transit
+T2-Eur3,GW-C14-0,transit
+T2-Eur3,GW-C15-1,transit
+T2-Eur3,GW-C16-0,transit
+T2-Eur4,GW-C11-0,transit
+T2-Eur4,GW-C13-0,transit
+T2-Eur4,GW-C15-0,transit
+T2-Eur5,GW-C10-0,transit
+T2-Eur5,GW-C15-1,transit
+IXP-Afr0,T2-Afr0,ixp_peer
+IXP-Afr0,T2-Afr1,ixp_peer
+IXP-Afr0,DC-H6-Afr,ixp_peer
+IXP-Afr0,ISP-C17-0,ixp_peer
+IXP-Afr0,ISP-C18-3,ixp_peer
+IXP-Afr0,ISP-C20-2,ixp_peer
+IXP-Afr0,ISP-C21-1,ixp_peer
+IXP-Afr0,ISP-C22-1,ixp_peer
+T2-Afr0,GW-C17-0,transit
+T2-Afr0,GW-C18-0,transit
+T2-Afr0,GW-C18-1,transit
+T2-Afr0,GW-C18-2,transit
+T2-Afr0,GW-C19-0,transit
+T2-Afr0,GW-C20-0,transit
+T2-Afr0,GW-C21-0,transit
+T2-Afr0,GW-C21-1,transit
+T2-Afr1,GW-C18-0,transit
+T2-Afr1,GW-C19-0,transit
+T2-Afr1,GW-C20-1,transit
+T2-Afr1,GW-C21-0,transit
+T2-Afr1,GW-C21-2,transit
+T2-Afr1,GW-C22-0,transit
+IXP-Mid0,T2-Mid0,ixp_peer
+IXP-Mid0,T2-Mid1,ixp_peer
+IXP-Mid0,T2-Mid2,ixp_peer
+IXP-Mid0,DC-H3-Mid,ixp_peer
+IXP-Mid0,DC-H6-Mid,ixp_peer
+IXP-Mid0,ISP-C23-1,ixp_peer
+IXP-Mid0,ISP-C23-3,ixp_peer
+IXP-Mid0,ISP-C27-1,ixp_peer
+T2-Mid0,GW-C22-0,transit
+T2-Mid0,GW-C23-0,transit
+T2-Mid0,GW-C24-0,transit
+T2-Mid0,GW-C24-2,transit
+T2-Mid0,GW-C25-1,transit
+T2-Mid1,GW-C18-2,transit
+T2-Mid1,GW-C19-0,transit
+T2-Mid1,GW-C24-0,transit
+T2-Mid1,GW-C25-1,transit
+T2-Mid1,GW-C27-0,transit
+T2-Mid1,GW-C30-0,transit
+T2-Mid2,GW-C10-0,transit
+T2-Mid2,GW-C24-1,transit
+T2-Mid2,GW-C25-0,transit
+T2-Mid2,GW-C26-0,transit
+T2-Mid2,GW-C27-0,transit
+T2-Mid2,GW-C27-1,transit
+IXP-Sou0,T2-Sou0,ixp_peer
+IXP-Sou0,T2-Sou1,ixp_peer
+IXP-Sou0,DC-H2-Sou,ixp_peer
+IXP-Sou0,DC-H5-Sou,ixp_peer
+T2-Sou0,GW-C24-2,transit
+T2-Sou0,GW-C28-0,transit
+T2-Sou0,GW-C28-1,transit
+T2-Sou0,GW-C28-2,transit
+T2-Sou0,GW-C29-0,transit
+T2-Sou0,GW-C29-2,transit
+T2-Sou0,GW-C30-1,transit
+T2-Sou1,GW-C23-0,transit
+T2-Sou1,GW-C28-0,transit
+T2-Sou1,GW-C28-1,transit
+T2-Sou1,GW-C28-2,transit
+T2-Sou1,GW-C29-0,transit
+T2-Sou1,GW-C29-1,transit
+T2-Sou1,GW-C29-2,transit
+T2-Sou1,GW-C30-0,transit
+T2-Sou1,GW-C30-1,transit
+T2-Sou1,GW-C31-1,transit
+T2-Sou1,GW-C35-0,transit
+IXP-Eas0,T2-Eas0,ixp_peer
+IXP-Eas0,T2-Eas1,ixp_peer
+IXP-Eas0,T2-Eas2,ixp_peer
+IXP-Eas0,T2-Eas3,ixp_peer
+IXP-Eas0,DC-H1-Eas,ixp_peer
+IXP-Eas0,DC-H2-Eas,ixp_peer
+IXP-Eas0,DC-H3-Eas,ixp_peer
+IXP-Eas0,DC-H4-Eas,ixp_peer
+IXP-Eas0,DC-H5-Eas,ixp_peer
+IXP-Eas1,T2-Eas4,ixp_peer
+IXP-Eas1,DC-H1-Eas,ixp_peer
+IXP-Eas1,DC-H2-Eas,ixp_peer
+IXP-Eas1,DC-H3-Eas,ixp_peer
+IXP-Eas1,DC-H4-Eas,ixp_peer
+IXP-Eas1,DC-H5-Eas,ixp_peer
+IXP-Eas1,ISP-C32-2,ixp_peer
+IXP-Eas1,ISP-C34-2,ixp_peer
+IXP-Eas1,ISP-C35-3,ixp_peer
+IXP-Eas2,T2-Eas1,ixp_peer
+IXP-Eas2,T2-Eas4,ixp_peer
+IXP-Eas2,DC-H1-Eas,ixp_peer
+IXP-Eas2,DC-H2-Eas,ixp_peer
+IXP-Eas2,DC-H3-Eas,ixp_peer
+IXP-Eas2,DC-H4-Eas,ixp_peer
+IXP-Eas2,DC-H5-Eas,ixp_peer
+IXP-Eas2,ISP-C33-3,ixp_peer
+T2-Eas0,GW-C31-1,transit
+T2-Eas0,GW-C33-2,transit
+T2-Eas0,GW-C34-1,transit
+T2-Eas1,GW-C31-0,transit
+T2-Eas1,GW-C31-1,transit
+T2-Eas1,GW-C32-1,transit
+T2-Eas1,GW-C33-1,transit
+T2-Eas1,GW-C34-0,transit
+T2-Eas1,GW-C34-2,transit
+T2-Eas2,GW-C32-0,transit
+T2-Eas2,GW-C34-0,transit
+T2-Eas2,GW-C34-1,transit
+T2-Eas2,GW-C35-0,transit
+T2-Eas3,GW-C31-0,transit
+T2-Eas3,GW-C35-0,transit
+T2-Eas4,GW-C32-0,transit
+T2-Eas4,GW-C33-0,transit
+T2-Eas4,GW-C33-2,transit
+IXP-SE 0,T2-SE 0,ixp_peer
+IXP-SE 0,T2-SE 1,ixp_peer
+IXP-SE 0,T2-SE 2,ixp_peer
+IXP-SE 0,DC-H1-SE ,ixp_peer
+IXP-SE 0,DC-H2-SE ,ixp_peer
+IXP-SE 0,DC-H5-SE ,ixp_peer
+IXP-SE 0,ISP-C36-0,ixp_peer
+IXP-SE 0,ISP-C39-0,ixp_peer
+IXP-SE 0,ISP-C39-2,ixp_peer
+IXP-SE 1,T2-SE 1,ixp_peer
+IXP-SE 1,DC-H1-SE ,ixp_peer
+IXP-SE 1,DC-H2-SE ,ixp_peer
+IXP-SE 1,DC-H5-SE ,ixp_peer
+IXP-SE 1,ISP-C36-3,ixp_peer
+T2-SE 0,GW-C36-0,transit
+T2-SE 0,GW-C36-1,transit
+T2-SE 0,GW-C37-1,transit
+T2-SE 0,GW-C38-0,transit
+T2-SE 0,GW-C39-0,transit
+T2-SE 0,GW-C39-1,transit
+T2-SE 1,GW-C36-2,transit
+T2-SE 1,GW-C37-0,transit
+T2-SE 1,GW-C39-1,transit
+T2-SE 1,GW-C39-2,transit
+T2-SE 2,GW-C36-1,transit
+T2-SE 2,GW-C36-2,transit
+T2-SE 2,GW-C37-0,transit
+T2-SE 2,GW-C38-0,transit
+T2-SE 2,GW-C39-0,transit
+DC-H1-N. ,DC-H1-Eur,cloud_wan
+DC-H1-N. ,DC-H1-S. ,cloud_wan
+DC-H1-N. ,ISP-C02-2,direct_peer
+DC-H1-Eur,DC-H1-Eas,cloud_wan
+DC-H1-Eur,ISP-C11-0,direct_peer
+DC-H1-Eur,ISP-C11-1,direct_peer
+DC-H1-Eur,ISP-C13-3,direct_peer
+DC-H1-Eur,ISP-C14-0,direct_peer
+DC-H1-Eas,DC-H1-SE ,cloud_wan
+DC-H1-Eas,ISP-C33-0,direct_peer
+DC-H1-Eas,ISP-C33-2,direct_peer
+DC-H1-Eas,ISP-C34-0,direct_peer
+DC-H1-SE ,DC-H1-S. ,cloud_wan
+DC-H1-SE ,ISP-C39-1,direct_peer
+DC-H1-S. ,ISP-C05-1,direct_peer
+DC-H1-S. ,ISP-C06-0,direct_peer
+DC-H1-S. ,ISP-C06-2,direct_peer
+DC-H1-S. ,ISP-C07-0,direct_peer
+DC-H1-S. ,ISP-C07-1,direct_peer
+DC-H1-S. ,ISP-C08-0,direct_peer
+DC-H1-S. ,ISP-C08-1,direct_peer
+DC-H1-S. ,ISP-C09-0,direct_peer
+DC-H1-S. ,ISP-C09-1,direct_peer
+DC-H1-S. ,ISP-C09-3,direct_peer
+DC-H2-N. ,DC-H2-Eur,cloud_wan
+DC-H2-N. ,DC-H2-Sou,cloud_wan
+DC-H2-N. ,ISP-C02-3,direct_peer
+DC-H2-N. ,ISP-C03-0,direct_peer
+DC-H2-N. ,ISP-C04-0,direct_peer
+DC-H2-Eur,DC-H2-Eas,cloud_wan
+DC-H2-Eur,ISP-C11-3,direct_peer
+DC-H2-Eur,ISP-C12-2,direct_peer
+DC-H2-Eur,ISP-C12-3,direct_peer
+DC-H2-Eas,DC-H2-SE ,cloud_wan
+DC-H2-Eas,ISP-C31-0,direct_peer
+DC-H2-Eas,ISP-C32-1,direct_peer
+DC-H2-Eas,ISP-C33-1,direct_peer
+DC-H2-SE ,DC-H2-Sou,cloud_wan
+DC-H2-SE ,ISP-C37-1,direct_peer
+DC-H2-SE ,ISP-C39-2,direct_peer
+DC-H2-Sou,ISP-C29-0,direct_peer
+DC-H2-Sou,ISP-C30-0,direct_peer
+DC-H2-Sou,ISP-C30-1,direct_peer
+DC-H3-N. ,DC-H3-Eur,cloud_wan
+DC-H3-N. ,DC-H3-Mid,cloud_wan
+DC-H3-N. ,ISP-C01-2,direct_peer
+DC-H3-N. ,ISP-C03-1,direct_peer
+DC-H3-Eur,DC-H3-Eas,cloud_wan
+DC-H3-Eur,ISP-C10-1,direct_peer
+DC-H3-Eur,ISP-C11-2,direct_peer
+DC-H3-Eur,ISP-C15-0,direct_peer
+DC-H3-Eur,ISP-C16-0,direct_peer
+DC-H3-Eas,DC-H3-Mid,cloud_wan
+DC-H3-Eas,ISP-C33-3,direct_peer
+DC-H3-Mid,ISP-C23-1,direct_peer
+DC-H3-Mid,ISP-C26-0,direct_peer
+DC-H3-Mid,ISP-C27-2,direct_peer
+DC-H3-Mid,ISP-C27-3,direct_peer
+DC-H4-N. ,DC-H4-Eur,cloud_wan
+DC-H4-N. ,DC-H4-Eas,cloud_wan
+DC-H4-Eur,DC-H4-Eas,cloud_wan
+DC-H4-Eur,ISP-C10-0,direct_peer
+DC-H4-Eur,ISP-C14-2,direct_peer
+DC-H4-Eur,ISP-C16-1,direct_peer
+DC-H5-Eas,DC-H5-SE ,cloud_wan
+DC-H5-Eas,DC-H5-Sou,cloud_wan
+DC-H5-Eas,ISP-C32-0,direct_peer
+DC-H5-Eas,ISP-C35-2,direct_peer
+DC-H5-SE ,DC-H5-Sou,cloud_wan
+DC-H5-SE ,ISP-C36-1,direct_peer
+DC-H5-SE ,ISP-C36-2,direct_peer
+DC-H5-SE ,ISP-C36-3,direct_peer
+DC-H5-SE ,ISP-C38-0,direct_peer
+DC-H5-SE ,ISP-C39-0,direct_peer
+DC-H5-Sou,ISP-C28-0,direct_peer
+DC-H5-Sou,ISP-C28-1,direct_peer
+DC-H5-Sou,ISP-C29-1,direct_peer
+DC-H6-Eur,DC-H6-Mid,cloud_wan
+DC-H6-Eur,DC-H6-Afr,cloud_wan
+DC-H6-Eur,ISP-C13-1,direct_peer
+DC-H6-Eur,ISP-C14-1,direct_peer
+DC-H6-Mid,DC-H6-N. ,cloud_wan
+DC-H6-Mid,ISP-C23-0,direct_peer
+DC-H6-Mid,ISP-C23-2,direct_peer
+DC-H6-Mid,ISP-C24-0,direct_peer
+DC-H6-Mid,ISP-C25-1,direct_peer
+DC-H6-Mid,ISP-C27-0,direct_peer
+DC-H6-N. ,DC-H6-Afr,cloud_wan
+DC-H6-N. ,ISP-C03-3,direct_peer
+DC-H6-Afr,ISP-C17-1,direct_peer
+DC-H6-Afr,ISP-C18-3,direct_peer
+DC-H6-Afr,ISP-C19-0,direct_peer
+DC-H6-Afr,ISP-C20-0,direct_peer
+DC-H6-Afr,ISP-C21-1,direct_peer
+DC-H6-Afr,ISP-C22-0,direct_peer
+DC-H6-Afr,ISP-C22-1,direct_peer
+GW-C01-0,ISP-C01-1,transit
+GW-C01-0,ISP-C01-2,transit
+GW-C01-1,ISP-C01-2,transit
+GW-C01-2,ISP-C01-0,transit
+GW-C01-2,ISP-C01-1,transit
+ISP-C01-0,ENT-C01-0-0,access
+ISP-C01-0,ENT-C01-0-1,access
+ISP-C01-0,HOM-C01-0-0,access
+ISP-C01-0,MOB-C01-0-0,access
+ISP-C01-0,ENT-C01-1-0,access
+ISP-C01-1,ENT-C01-1-0,access
+ISP-C01-1,ENT-C01-1-1,access
+ISP-C01-1,UNI-C01-1-0,access
+ISP-C01-1,HOM-C01-1-0,access
+ISP-C01-1,MOB-C01-1-0,access
+ISP-C01-1,ENT-C01-2-0,access
+ISP-C01-1,ENT-C01-2-1,access
+ISP-C01-2,ENT-C01-2-0,access
+ISP-C01-2,ENT-C01-2-1,access
+ISP-C01-2,HOM-C01-2-0,access
+ISP-C01-2,MOB-C01-2-0,access
+GW-C02-0,ISP-C02-0,transit
+GW-C02-0,ISP-C02-2,transit
+GW-C02-0,ISP-C02-3,transit
+GW-C02-1,ISP-C02-0,transit
+GW-C02-1,ISP-C02-1,transit
+ISP-C02-0,ENT-C02-0-0,access
+ISP-C02-0,ENT-C02-0-1,access
+ISP-C02-0,HOM-C02-0-0,access
+ISP-C02-0,MOB-C02-0-0,access
+ISP-C02-0,ENT-C02-1-0,access
+ISP-C02-1,ENT-C02-1-0,access
+ISP-C02-1,ENT-C02-1-1,access
+ISP-C02-1,UNI-C02-1-0,access
+ISP-C02-1,HOM-C02-1-0,access
+ISP-C02-1,MOB-C02-1-0,access
+ISP-C02-2,ENT-C02-2-0,access
+ISP-C02-2,ENT-C02-2-1,access
+ISP-C02-2,UNI-C02-2-0,access
+ISP-C02-2,HOM-C02-2-0,access
+ISP-C02-2,MOB-C02-2-0,access
+ISP-C02-3,ENT-C02-3-0,access
+ISP-C02-3,ENT-C02-3-1,access
+ISP-C02-3,HOM-C02-3-0,access
+ISP-C02-3,MOB-C02-3-0,access
+GW-C03-0,ISP-C03-0,transit
+GW-C03-0,ISP-C03-1,transit
+GW-C03-0,ISP-C03-3,transit
+GW-C03-1,ISP-C03-0,transit
+GW-C03-1,ISP-C03-1,transit
+GW-C03-1,ISP-C03-2,transit
+ISP-C03-0,ENT-C03-0-0,access
+ISP-C03-0,ENT-C03-0-1,access
+ISP-C03-0,UNI-C03-0-0,access
+ISP-C03-0,HOM-C03-0-0,access
+ISP-C03-0,MOB-C03-0-0,access
+ISP-C03-1,ENT-C03-1-0,access
+ISP-C03-1,ENT-C03-1-1,access
+ISP-C03-1,UNI-C03-1-0,access
+ISP-C03-1,HOM-C03-1-0,access
+ISP-C03-1,MOB-C03-1-0,access
+ISP-C03-1,ENT-C03-3-0,access
+ISP-C03-2,ENT-C03-2-0,access
+ISP-C03-2,ENT-C03-2-1,access
+ISP-C03-2,UNI-C03-2-0,access
+ISP-C03-2,HOM-C03-2-0,access
+ISP-C03-2,MOB-C03-2-0,access
+ISP-C03-3,ENT-C03-3-0,access
+ISP-C03-3,ENT-C03-3-1,access
+ISP-C03-3,UNI-C03-3-0,access
+ISP-C03-3,HOM-C03-3-0,access
+ISP-C03-3,MOB-C03-3-0,access
+GW-C04-0,ISP-C04-0,transit
+GW-C04-0,ISP-C04-1,transit
+GW-C04-0,ISP-C04-2,transit
+GW-C04-0,ISP-C04-3,transit
+GW-C04-1,ISP-C04-0,transit
+GW-C04-1,ISP-C04-2,transit
+GW-C04-1,ISP-C04-3,transit
+ISP-C04-0,ENT-C04-0-0,access
+ISP-C04-0,ENT-C04-0-1,access
+ISP-C04-0,HOM-C04-0-0,access
+ISP-C04-0,MOB-C04-0-0,access
+ISP-C04-0,ENT-C04-1-0,access
+ISP-C04-1,ENT-C04-1-0,access
+ISP-C04-1,ENT-C04-1-1,access
+ISP-C04-1,UNI-C04-1-0,access
+ISP-C04-1,HOM-C04-1-0,access
+ISP-C04-1,MOB-C04-1-0,access
+ISP-C04-1,ENT-C04-2-1,access
+ISP-C04-1,ENT-C04-2-0,access
+ISP-C04-2,ENT-C04-2-0,access
+ISP-C04-2,ENT-C04-2-1,access
+ISP-C04-2,HOM-C04-2-0,access
+ISP-C04-2,MOB-C04-2-0,access
+ISP-C04-3,ENT-C04-3-0,access
+ISP-C04-3,ENT-C04-3-1,access
+ISP-C04-3,UNI-C04-3-0,access
+ISP-C04-3,HOM-C04-3-0,access
+ISP-C04-3,MOB-C04-3-0,access
+GW-C05-0,ISP-C05-0,transit
+GW-C05-0,ISP-C05-1,transit
+GW-C05-0,ISP-C05-2,transit
+GW-C05-1,ISP-C05-2,transit
+ISP-C05-0,ENT-C05-0-0,access
+ISP-C05-0,ENT-C05-0-1,access
+ISP-C05-0,UNI-C05-0-0,access
+ISP-C05-0,HOM-C05-0-0,access
+ISP-C05-0,MOB-C05-0-0,access
+ISP-C05-0,ENT-C05-1-1,access
+ISP-C05-0,ENT-C05-2-1,access
+ISP-C05-1,ENT-C05-1-0,access
+ISP-C05-1,ENT-C05-1-1,access
+ISP-C05-1,HOM-C05-1-0,access
+ISP-C05-1,MOB-C05-1-0,access
+ISP-C05-2,ENT-C05-2-0,access
+ISP-C05-2,ENT-C05-2-1,access
+ISP-C05-2,UNI-C05-2-0,access
+ISP-C05-2,HOM-C05-2-0,access
+ISP-C05-2,MOB-C05-2-0,access
+GW-C06-0,ISP-C06-0,transit
+GW-C06-0,ISP-C06-1,transit
+GW-C06-0,ISP-C06-2,transit
+ISP-C06-0,ENT-C06-0-0,access
+ISP-C06-0,ENT-C06-0-1,access
+ISP-C06-0,UNI-C06-0-0,access
+ISP-C06-0,HOM-C06-0-0,access
+ISP-C06-0,MOB-C06-0-0,access
+ISP-C06-1,ENT-C06-1-0,access
+ISP-C06-1,ENT-C06-1-1,access
+ISP-C06-1,HOM-C06-1-0,access
+ISP-C06-1,MOB-C06-1-0,access
+ISP-C06-2,ENT-C06-2-0,access
+ISP-C06-2,ENT-C06-2-1,access
+ISP-C06-2,HOM-C06-2-0,access
+ISP-C06-2,MOB-C06-2-0,access
+GW-C07-0,ISP-C07-0,transit
+GW-C07-0,ISP-C07-1,transit
+ISP-C07-0,ENT-C07-0-0,access
+ISP-C07-0,ENT-C07-0-1,access
+ISP-C07-0,HOM-C07-0-0,access
+ISP-C07-0,MOB-C07-0-0,access
+ISP-C07-0,ENT-C07-1-1,access
+ISP-C07-0,ENT-C07-1-0,access
+ISP-C07-1,ENT-C07-1-0,access
+ISP-C07-1,ENT-C07-1-1,access
+ISP-C07-1,UNI-C07-1-0,access
+ISP-C07-1,HOM-C07-1-0,access
+ISP-C07-1,MOB-C07-1-0,access
+GW-C08-0,ISP-C08-0,transit
+GW-C08-0,ISP-C08-1,transit
+GW-C08-1,ISP-C08-1,transit
+ISP-C08-0,ENT-C08-0-0,access
+ISP-C08-0,ENT-C08-0-1,access
+ISP-C08-0,UNI-C08-0-0,access
+ISP-C08-0,HOM-C08-0-0,access
+ISP-C08-0,MOB-C08-0-0,access
+ISP-C08-0,ENT-C08-1-1,access
+ISP-C08-1,ENT-C08-1-0,access
+ISP-C08-1,ENT-C08-1-1,access
+ISP-C08-1,UNI-C08-1-0,access
+ISP-C08-1,HOM-C08-1-0,access
+ISP-C08-1,MOB-C08-1-0,access
+GW-C09-0,ISP-C09-0,transit
+GW-C09-0,ISP-C09-1,transit
+GW-C09-0,ISP-C09-2,transit
+GW-C09-0,ISP-C09-3,transit
+ISP-C09-0,ENT-C09-0-0,access
+ISP-C09-0,ENT-C09-0-1,access
+ISP-C09-0,UNI-C09-0-0,access
+ISP-C09-0,HOM-C09-0-0,access
+ISP-C09-0,MOB-C09-0-0,access
+ISP-C09-0,ENT-C09-1-1,access
+ISP-C09-1,ENT-C09-1-0,access
+ISP-C09-1,ENT-C09-1-1,access
+ISP-C09-1,HOM-C09-1-0,access
+ISP-C09-1,MOB-C09-1-0,access
+ISP-C09-2,ENT-C09-2-0,access
+ISP-C09-2,ENT-C09-2-1,access
+ISP-C09-2,HOM-C09-2-0,access
+ISP-C09-2,MOB-C09-2-0,access
+ISP-C09-3,ENT-C09-3-0,access
+ISP-C09-3,ENT-C09-3-1,access
+ISP-C09-3,UNI-C09-3-0,access
+ISP-C09-3,HOM-C09-3-0,access
+ISP-C09-3,MOB-C09-3-0,access
+GW-C10-0,ISP-C10-0,transit
+GW-C10-0,ISP-C10-1,transit
+GW-C10-0,ISP-C10-2,transit
+ISP-C10-0,ENT-C10-0-0,access
+ISP-C10-0,ENT-C10-0-1,access
+ISP-C10-0,UNI-C10-0-0,access
+ISP-C10-0,HOM-C10-0-0,access
+ISP-C10-0,MOB-C10-0-0,access
+ISP-C10-1,ENT-C10-1-0,access
+ISP-C10-1,ENT-C10-1-1,access
+ISP-C10-1,HOM-C10-1-0,access
+ISP-C10-1,MOB-C10-1-0,access
+ISP-C10-2,ENT-C10-2-0,access
+ISP-C10-2,ENT-C10-2-1,access
+ISP-C10-2,UNI-C10-2-0,access
+ISP-C10-2,HOM-C10-2-0,access
+ISP-C10-2,MOB-C10-2-0,access
+GW-C11-0,ISP-C11-0,transit
+GW-C11-0,ISP-C11-1,transit
+GW-C11-0,ISP-C11-2,transit
+GW-C11-0,ISP-C11-3,transit
+ISP-C11-0,ENT-C11-0-0,access
+ISP-C11-0,ENT-C11-0-1,access
+ISP-C11-0,UNI-C11-0-0,access
+ISP-C11-0,HOM-C11-0-0,access
+ISP-C11-0,MOB-C11-0-0,access
+ISP-C11-1,ENT-C11-1-0,access
+ISP-C11-1,ENT-C11-1-1,access
+ISP-C11-1,HOM-C11-1-0,access
+ISP-C11-1,MOB-C11-1-0,access
+ISP-C11-2,ENT-C11-2-0,access
+ISP-C11-2,ENT-C11-2-1,access
+ISP-C11-2,HOM-C11-2-0,access
+ISP-C11-2,MOB-C11-2-0,access
+ISP-C11-3,ENT-C11-3-0,access
+ISP-C11-3,ENT-C11-3-1,access
+ISP-C11-3,HOM-C11-3-0,access
+ISP-C11-3,MOB-C11-3-0,access
+GW-C12-0,ISP-C12-0,transit
+GW-C12-0,ISP-C12-1,transit
+GW-C12-0,ISP-C12-2,transit
+GW-C12-0,ISP-C12-3,transit
+ISP-C12-0,ENT-C12-0-0,access
+ISP-C12-0,ENT-C12-0-1,access
+ISP-C12-0,UNI-C12-0-0,access
+ISP-C12-0,HOM-C12-0-0,access
+ISP-C12-0,MOB-C12-0-0,access
+ISP-C12-0,ENT-C12-1-1,access
+ISP-C12-1,ENT-C12-1-0,access
+ISP-C12-1,ENT-C12-1-1,access
+ISP-C12-1,HOM-C12-1-0,access
+ISP-C12-1,MOB-C12-1-0,access
+ISP-C12-2,ENT-C12-2-0,access
+ISP-C12-2,ENT-C12-2-1,access
+ISP-C12-2,UNI-C12-2-0,access
+ISP-C12-2,HOM-C12-2-0,access
+ISP-C12-2,MOB-C12-2-0,access
+ISP-C12-2,ENT-C12-3-1,access
+ISP-C12-3,ENT-C12-3-0,access
+ISP-C12-3,ENT-C12-3-1,access
+ISP-C12-3,HOM-C12-3-0,access
+ISP-C12-3,MOB-C12-3-0,access
+GW-C13-0,ISP-C13-2,transit
+GW-C13-0,ISP-C13-3,transit
+GW-C13-1,ISP-C13-0,transit
+GW-C13-1,ISP-C13-1,transit
+GW-C13-1,ISP-C13-3,transit
+GW-C13-2,ISP-C13-1,transit
+ISP-C13-0,ENT-C13-0-0,access
+ISP-C13-0,ENT-C13-0-1,access
+ISP-C13-0,UNI-C13-0-0,access
+ISP-C13-0,HOM-C13-0-0,access
+ISP-C13-0,MOB-C13-0-0,access
+ISP-C13-0,ENT-C13-1-1,access
+ISP-C13-0,ENT-C13-2-0,access
+ISP-C13-1,ENT-C13-1-0,access
+ISP-C13-1,ENT-C13-1-1,access
+ISP-C13-1,HOM-C13-1-0,access
+ISP-C13-1,MOB-C13-1-0,access
+ISP-C13-2,ENT-C13-2-0,access
+ISP-C13-2,ENT-C13-2-1,access
+ISP-C13-2,HOM-C13-2-0,access
+ISP-C13-2,MOB-C13-2-0,access
+ISP-C13-3,ENT-C13-3-0,access
+ISP-C13-3,ENT-C13-3-1,access
+ISP-C13-3,UNI-C13-3-0,access
+ISP-C13-3,HOM-C13-3-0,access
+ISP-C13-3,MOB-C13-3-0,access
+GW-C14-0,ISP-C14-0,transit
+GW-C14-0,ISP-C14-3,transit
+GW-C14-1,ISP-C14-0,transit
+GW-C14-1,ISP-C14-1,transit
+GW-C14-1,ISP-C14-2,transit
+GW-C14-1,ISP-C14-3,transit
+ISP-C14-0,ENT-C14-0-0,access
+ISP-C14-0,ENT-C14-0-1,access
+ISP-C14-0,HOM-C14-0-0,access
+ISP-C14-0,MOB-C14-0-0,access
+ISP-C14-0,ENT-C14-1-1,access
+ISP-C14-0,ENT-C14-1-0,access
+ISP-C14-0,ENT-C14-3-0,access
+ISP-C14-1,ENT-C14-1-0,access
+ISP-C14-1,ENT-C14-1-1,access
+ISP-C14-1,HOM-C14-1-0,access
+ISP-C14-1,MOB-C14-1-0,access
+ISP-C14-1,ENT-C14-2-0,access
+ISP-C14-2,ENT-C14-2-0,access
+ISP-C14-2,ENT-C14-2-1,access
+ISP-C14-2,UNI-C14-2-0,access
+ISP-C14-2,HOM-C14-2-0,access
+ISP-C14-2,MOB-C14-2-0,access
+ISP-C14-3,ENT-C14-3-0,access
+ISP-C14-3,ENT-C14-3-1,access
+ISP-C14-3,UNI-C14-3-0,access
+ISP-C14-3,HOM-C14-3-0,access
+ISP-C14-3,MOB-C14-3-0,access
+GW-C15-0,ISP-C15-0,transit
+GW-C15-1,ISP-C15-1,transit
+ISP-C15-0,ENT-C15-0-0,access
+ISP-C15-0,ENT-C15-0-1,access
+ISP-C15-0,UNI-C15-0-0,access
+ISP-C15-0,HOM-C15-0-0,access
+ISP-C15-0,MOB-C15-0-0,access
+ISP-C15-0,ENT-C15-1-1,access
+ISP-C15-1,ENT-C15-1-0,access
+ISP-C15-1,ENT-C15-1-1,access
+ISP-C15-1,HOM-C15-1-0,access
+ISP-C15-1,MOB-C15-1-0,access
+GW-C16-0,ISP-C16-0,transit
+GW-C16-0,ISP-C16-1,transit
+GW-C16-0,ISP-C16-2,transit
+ISP-C16-0,ENT-C16-0-0,access
+ISP-C16-0,ENT-C16-0-1,access
+ISP-C16-0,HOM-C16-0-0,access
+ISP-C16-0,MOB-C16-0-0,access
+ISP-C16-0,ENT-C16-1-0,access
+ISP-C16-1,ENT-C16-1-0,access
+ISP-C16-1,ENT-C16-1-1,access
+ISP-C16-1,UNI-C16-1-0,access
+ISP-C16-1,HOM-C16-1-0,access
+ISP-C16-1,MOB-C16-1-0,access
+ISP-C16-2,ENT-C16-2-0,access
+ISP-C16-2,ENT-C16-2-1,access
+ISP-C16-2,HOM-C16-2-0,access
+ISP-C16-2,MOB-C16-2-0,access
+GW-C17-0,ISP-C17-0,transit
+GW-C17-0,ISP-C17-1,transit
+GW-C17-0,ISP-C17-2,transit
+ISP-C17-0,ENT-C17-0-0,access
+ISP-C17-0,ENT-C17-0-1,access
+ISP-C17-0,UNI-C17-0-0,access
+ISP-C17-0,HOM-C17-0-0,access
+ISP-C17-0,MOB-C17-0-0,access
+ISP-C17-1,ENT-C17-1-0,access
+ISP-C17-1,ENT-C17-1-1,access
+ISP-C17-1,HOM-C17-1-0,access
+ISP-C17-1,MOB-C17-1-0,access
+ISP-C17-2,ENT-C17-2-0,access
+ISP-C17-2,ENT-C17-2-1,access
+ISP-C17-2,UNI-C17-2-0,access
+ISP-C17-2,HOM-C17-2-0,access
+ISP-C17-2,MOB-C17-2-0,access
+GW-C18-0,ISP-C18-0,transit
+GW-C18-0,ISP-C18-1,transit
+GW-C18-0,ISP-C18-2,transit
+GW-C18-1,ISP-C18-3,transit
+GW-C18-2,ISP-C18-0,transit
+GW-C18-2,ISP-C18-1,transit
+GW-C18-2,ISP-C18-2,transit
+ISP-C18-0,ENT-C18-0-0,access
+ISP-C18-0,ENT-C18-0-1,access
+ISP-C18-0,UNI-C18-0-0,access
+ISP-C18-0,HOM-C18-0-0,access
+ISP-C18-0,MOB-C18-0-0,access
+ISP-C18-1,ENT-C18-1-0,access
+ISP-C18-1,ENT-C18-1-1,access
+ISP-C18-1,HOM-C18-1-0,access
+ISP-C18-1,MOB-C18-1-0,access
+ISP-C18-1,ENT-C18-2-0,access
+ISP-C18-2,ENT-C18-2-0,access
+ISP-C18-2,ENT-C18-2-1,access
+ISP-C18-2,UNI-C18-2-0,access
+ISP-C18-2,HOM-C18-2-0,access
+ISP-C18-2,MOB-C18-2-0,access
+ISP-C18-3,ENT-C18-3-0,access
+ISP-C18-3,ENT-C18-3-1,access
+ISP-C18-3,HOM-C18-3-0,access
+ISP-C18-3,MOB-C18-3-0,access
+GW-C19-0,ISP-C19-0,transit
+GW-C19-0,ISP-C19-1,transit
+ISP-C19-0,ENT-C19-0-0,access
+ISP-C19-0,ENT-C19-0-1,access
+ISP-C19-0,HOM-C19-0-0,access
+ISP-C19-0,MOB-C19-0-0,access
+ISP-C19-0,ENT-C19-1-0,access
+ISP-C19-1,ENT-C19-1-0,access
+ISP-C19-1,ENT-C19-1-1,access
+ISP-C19-1,UNI-C19-1-0,access
+ISP-C19-1,HOM-C19-1-0,access
+ISP-C19-1,MOB-C19-1-0,access
+GW-C20-0,ISP-C20-0,transit
+GW-C20-0,ISP-C20-1,transit
+GW-C20-0,ISP-C20-2,transit
+GW-C20-1,ISP-C20-2,transit
+ISP-C20-0,ENT-C20-0-0,access
+ISP-C20-0,ENT-C20-0-1,access
+ISP-C20-0,HOM-C20-0-0,access
+ISP-C20-0,MOB-C20-0-0,access
+ISP-C20-1,ENT-C20-1-0,access
+ISP-C20-1,ENT-C20-1-1,access
+ISP-C20-1,UNI-C20-1-0,access
+ISP-C20-1,HOM-C20-1-0,access
+ISP-C20-1,MOB-C20-1-0,access
+ISP-C20-2,ENT-C20-2-0,access
+ISP-C20-2,ENT-C20-2-1,access
+ISP-C20-2,HOM-C20-2-0,access
+ISP-C20-2,MOB-C20-2-0,access
+GW-C21-1,ISP-C21-0,transit
+GW-C21-1,ISP-C21-1,transit
+GW-C21-2,ISP-C21-0,transit
+ISP-C21-0,ENT-C21-0-0,access
+ISP-C21-0,ENT-C21-0-1,access
+ISP-C21-0,HOM-C21-0-0,access
+ISP-C21-0,MOB-C21-0-0,access
+ISP-C21-1,ENT-C21-1-0,access
+ISP-C21-1,ENT-C21-1-1,access
+ISP-C21-1,UNI-C21-1-0,access
+ISP-C21-1,HOM-C21-1-0,access
+ISP-C21-1,MOB-C21-1-0,access
+GW-C22-0,ISP-C22-0,transit
+GW-C22-0,ISP-C22-1,transit
+ISP-C22-0,ENT-C22-0-0,access
+ISP-C22-0,ENT-C22-0-1,access
+ISP-C22-0,HOM-C22-0-0,access
+ISP-C22-0,MOB-C22-0-0,access
+ISP-C22-0,ENT-C22-1-1,access
+ISP-C22-1,ENT-C22-1-0,access
+ISP-C22-1,ENT-C22-1-1,access
+ISP-C22-1,HOM-C22-1-0,access
+ISP-C22-1,MOB-C22-1-0,access
+GW-C23-0,ISP-C23-0,transit
+GW-C23-0,ISP-C23-1,transit
+GW-C23-0,ISP-C23-2,transit
+GW-C23-0,ISP-C23-3,transit
+ISP-C23-0,ENT-C23-0-0,access
+ISP-C23-0,ENT-C23-0-1,access
+ISP-C23-0,HOM-C23-0-0,access
+ISP-C23-0,MOB-C23-0-0,access
+ISP-C23-1,ENT-C23-1-0,access
+ISP-C23-1,ENT-C23-1-1,access
+ISP-C23-1,UNI-C23-1-0,access
+ISP-C23-1,HOM-C23-1-0,access
+ISP-C23-1,MOB-C23-1-0,access
+ISP-C23-2,ENT-C23-2-0,access
+ISP-C23-2,ENT-C23-2-1,access
+ISP-C23-2,UNI-C23-2-0,access
+ISP-C23-2,HOM-C23-2-0,access
+ISP-C23-2,MOB-C23-2-0,access
+ISP-C23-3,ENT-C23-3-0,access
+ISP-C23-3,ENT-C23-3-1,access
+ISP-C23-3,HOM-C23-3-0,access
+ISP-C23-3,MOB-C23-3-0,access
+GW-C24-0,ISP-C24-0,transit
+GW-C24-1,ISP-C24-0,transit
+GW-C24-1,ISP-C24-1,transit
+GW-C24-2,ISP-C24-1,transit
+ISP-C24-0,ENT-C24-0-0,access
+ISP-C24-0,ENT-C24-0-1,access
+ISP-C24-0,HOM-C24-0-0,access
+ISP-C24-0,MOB-C24-0-0,access
+ISP-C24-1,ENT-C24-1-0,access
+ISP-C24-1,ENT-C24-1-1,access
+ISP-C24-1,HOM-C24-1-0,access
+ISP-C24-1,MOB-C24-1-0,access
+GW-C25-0,ISP-C25-0,transit
+GW-C25-0,ISP-C25-1,transit
+GW-C25-0,ISP-C25-3,transit
+GW-C25-1,ISP-C25-2,transit
+ISP-C25-0,ENT-C25-0-0,access
+ISP-C25-0,ENT-C25-0-1,access
+ISP-C25-0,UNI-C25-0-0,access
+ISP-C25-0,HOM-C25-0-0,access
+ISP-C25-0,MOB-C25-0-0,access
+ISP-C25-0,ENT-C25-2-0,access
+ISP-C25-1,ENT-C25-1-0,access
+ISP-C25-1,ENT-C25-1-1,access
+ISP-C25-1,UNI-C25-1-0,access
+ISP-C25-1,HOM-C25-1-0,access
+ISP-C25-1,MOB-C25-1-0,access
+ISP-C25-1,ENT-C25-3-1,access
+ISP-C25-2,ENT-C25-2-0,access
+ISP-C25-2,ENT-C25-2-1,access
+ISP-C25-2,HOM-C25-2-0,access
+ISP-C25-2,MOB-C25-2-0,access
+ISP-C25-3,ENT-C25-3-0,access
+ISP-C25-3,ENT-C25-3-1,access
+ISP-C25-3,UNI-C25-3-0,access
+ISP-C25-3,HOM-C25-3-0,access
+ISP-C25-3,MOB-C25-3-0,access
+GW-C26-0,ISP-C26-0,transit
+GW-C26-0,ISP-C26-1,transit
+GW-C26-0,ISP-C26-2,transit
+GW-C26-0,ISP-C26-3,transit
+ISP-C26-0,ENT-C26-0-0,access
+ISP-C26-0,ENT-C26-0-1,access
+ISP-C26-0,HOM-C26-0-0,access
+ISP-C26-0,MOB-C26-0-0,access
+ISP-C26-0,ENT-C26-1-1,access
+ISP-C26-0,ENT-C26-3-0,access
+ISP-C26-1,ENT-C26-1-0,access
+ISP-C26-1,ENT-C26-1-1,access
+ISP-C26-1,HOM-C26-1-0,access
+ISP-C26-1,MOB-C26-1-0,access
+ISP-C26-1,ENT-C26-2-1,access
+ISP-C26-1,ENT-C26-3-0,access
+ISP-C26-2,ENT-C26-2-0,access
+ISP-C26-2,ENT-C26-2-1,access
+ISP-C26-2,HOM-C26-2-0,access
+ISP-C26-2,MOB-C26-2-0,access
+ISP-C26-3,ENT-C26-3-0,access
+ISP-C26-3,ENT-C26-3-1,access
+ISP-C26-3,HOM-C26-3-0,access
+ISP-C26-3,MOB-C26-3-0,access
+GW-C27-0,ISP-C27-0,transit
+GW-C27-0,ISP-C27-1,transit
+GW-C27-0,ISP-C27-2,transit
+GW-C27-1,ISP-C27-1,transit
+GW-C27-1,ISP-C27-2,transit
+GW-C27-1,ISP-C27-3,transit
+ISP-C27-0,ENT-C27-0-0,access
+ISP-C27-0,ENT-C27-0-1,access
+ISP-C27-0,HOM-C27-0-0,access
+ISP-C27-0,MOB-C27-0-0,access
+ISP-C27-0,ENT-C27-3-0,access
+ISP-C27-0,ENT-C27-3-1,access
+ISP-C27-1,ENT-C27-1-0,access
+ISP-C27-1,ENT-C27-1-1,access
+ISP-C27-1,HOM-C27-1-0,access
+ISP-C27-1,MOB-C27-1-0,access
+ISP-C27-1,ENT-C27-2-1,access
+ISP-C27-2,ENT-C27-2-0,access
+ISP-C27-2,ENT-C27-2-1,access
+ISP-C27-2,HOM-C27-2-0,access
+ISP-C27-2,MOB-C27-2-0,access
+ISP-C27-3,ENT-C27-3-0,access
+ISP-C27-3,ENT-C27-3-1,access
+ISP-C27-3,UNI-C27-3-0,access
+ISP-C27-3,HOM-C27-3-0,access
+ISP-C27-3,MOB-C27-3-0,access
+GW-C28-0,ISP-C28-0,transit
+GW-C28-1,ISP-C28-1,transit
+GW-C28-2,ISP-C28-0,transit
+ISP-C28-0,ENT-C28-0-0,access
+ISP-C28-0,ENT-C28-0-1,access
+ISP-C28-0,HOM-C28-0-0,access
+ISP-C28-0,MOB-C28-0-0,access
+ISP-C28-0,ENT-C28-1-0,access
+ISP-C28-1,ENT-C28-1-0,access
+ISP-C28-1,ENT-C28-1-1,access
+ISP-C28-1,HOM-C28-1-0,access
+ISP-C28-1,MOB-C28-1-0,access
+GW-C29-0,ISP-C29-0,transit
+GW-C29-1,ISP-C29-1,transit
+GW-C29-1,ISP-C29-2,transit
+GW-C29-1,ISP-C29-3,transit
+GW-C29-2,ISP-C29-3,transit
+ISP-C29-0,ENT-C29-0-0,access
+ISP-C29-0,ENT-C29-0-1,access
+ISP-C29-0,UNI-C29-0-0,access
+ISP-C29-0,HOM-C29-0-0,access
+ISP-C29-0,MOB-C29-0-0,access
+ISP-C29-0,ENT-C29-1-0,access
+ISP-C29-0,ENT-C29-1-1,access
+ISP-C29-1,ENT-C29-1-0,access
+ISP-C29-1,ENT-C29-1-1,access
+ISP-C29-1,UNI-C29-1-0,access
+ISP-C29-1,HOM-C29-1-0,access
+ISP-C29-1,MOB-C29-1-0,access
+ISP-C29-1,ENT-C29-3-1,access
+ISP-C29-2,ENT-C29-2-0,access
+ISP-C29-2,ENT-C29-2-1,access
+ISP-C29-2,HOM-C29-2-0,access
+ISP-C29-2,MOB-C29-2-0,access
+ISP-C29-2,ENT-C29-3-0,access
+ISP-C29-3,ENT-C29-3-0,access
+ISP-C29-3,ENT-C29-3-1,access
+ISP-C29-3,HOM-C29-3-0,access
+ISP-C29-3,MOB-C29-3-0,access
+GW-C30-0,ISP-C30-1,transit
+GW-C30-1,ISP-C30-0,transit
+ISP-C30-0,ENT-C30-0-0,access
+ISP-C30-0,ENT-C30-0-1,access
+ISP-C30-0,UNI-C30-0-0,access
+ISP-C30-0,HOM-C30-0-0,access
+ISP-C30-0,MOB-C30-0-0,access
+ISP-C30-0,ENT-C30-1-0,access
+ISP-C30-1,ENT-C30-1-0,access
+ISP-C30-1,ENT-C30-1-1,access
+ISP-C30-1,UNI-C30-1-0,access
+ISP-C30-1,HOM-C30-1-0,access
+ISP-C30-1,MOB-C30-1-0,access
+GW-C31-0,ISP-C31-0,transit
+GW-C31-1,ISP-C31-0,transit
+GW-C31-1,ISP-C31-1,transit
+ISP-C31-0,ENT-C31-0-0,access
+ISP-C31-0,ENT-C31-0-1,access
+ISP-C31-0,HOM-C31-0-0,access
+ISP-C31-0,MOB-C31-0-0,access
+ISP-C31-1,ENT-C31-1-0,access
+ISP-C31-1,ENT-C31-1-1,access
+ISP-C31-1,UNI-C31-1-0,access
+ISP-C31-1,HOM-C31-1-0,access
+ISP-C31-1,MOB-C31-1-0,access
+GW-C32-1,ISP-C32-0,transit
+GW-C32-1,ISP-C32-1,transit
+GW-C32-1,ISP-C32-2,transit
+ISP-C32-0,ENT-C32-0-0,access
+ISP-C32-0,ENT-C32-0-1,access
+ISP-C32-0,HOM-C32-0-0,access
+ISP-C32-0,MOB-C32-0-0,access
+ISP-C32-1,ENT-C32-1-0,access
+ISP-C32-1,ENT-C32-1-1,access
+ISP-C32-1,UNI-C32-1-0,access
+ISP-C32-1,HOM-C32-1-0,access
+ISP-C32-1,MOB-C32-1-0,access
+ISP-C32-2,ENT-C32-2-0,access
+ISP-C32-2,ENT-C32-2-1,access
+ISP-C32-2,HOM-C32-2-0,access
+ISP-C32-2,MOB-C32-2-0,access
+GW-C33-0,ISP-C33-0,transit
+GW-C33-0,ISP-C33-2,transit
+GW-C33-1,ISP-C33-0,transit
+GW-C33-1,ISP-C33-1,transit
+GW-C33-1,ISP-C33-2,transit
+GW-C33-2,ISP-C33-3,transit
+ISP-C33-0,ENT-C33-0-0,access
+ISP-C33-0,ENT-C33-0-1,access
+ISP-C33-0,UNI-C33-0-0,access
+ISP-C33-0,HOM-C33-0-0,access
+ISP-C33-0,MOB-C33-0-0,access
+ISP-C33-1,ENT-C33-1-0,access
+ISP-C33-1,ENT-C33-1-1,access
+ISP-C33-1,UNI-C33-1-0,access
+ISP-C33-1,HOM-C33-1-0,access
+ISP-C33-1,MOB-C33-1-0,access
+ISP-C33-1,ENT-C33-3-1,access
+ISP-C33-2,ENT-C33-2-0,access
+ISP-C33-2,ENT-C33-2-1,access
+ISP-C33-2,HOM-C33-2-0,access
+ISP-C33-2,MOB-C33-2-0,access
+ISP-C33-2,ENT-C33-3-0,access
+ISP-C33-3,ENT-C33-3-0,access
+ISP-C33-3,ENT-C33-3-1,access
+ISP-C33-3,UNI-C33-3-0,access
+ISP-C33-3,HOM-C33-3-0,access
+ISP-C33-3,MOB-C33-3-0,access
+GW-C34-0,ISP-C34-3,transit
+GW-C34-1,ISP-C34-0,transit
+GW-C34-1,ISP-C34-1,transit
+GW-C34-1,ISP-C34-2,transit
+GW-C34-1,ISP-C34-3,transit
+GW-C34-2,ISP-C34-0,transit
+GW-C34-2,ISP-C34-2,transit
+ISP-C34-0,ENT-C34-0-0,access
+ISP-C34-0,ENT-C34-0-1,access
+ISP-C34-0,UNI-C34-0-0,access
+ISP-C34-0,HOM-C34-0-0,access
+ISP-C34-0,MOB-C34-0-0,access
+ISP-C34-1,ENT-C34-1-0,access
+ISP-C34-1,ENT-C34-1-1,access
+ISP-C34-1,HOM-C34-1-0,access
+ISP-C34-1,MOB-C34-1-0,access
+ISP-C34-2,ENT-C34-2-0,access
+ISP-C34-2,ENT-C34-2-1,access
+ISP-C34-2,UNI-C34-2-0,access
+ISP-C34-2,HOM-C34-2-0,access
+ISP-C34-2,MOB-C34-2-0,access
+ISP-C34-2,ENT-C34-3-1,access
+ISP-C34-3,ENT-C34-3-0,access
+ISP-C34-3,ENT-C34-3-1,access
+ISP-C34-3,HOM-C34-3-0,access
+ISP-C34-3,MOB-C34-3-0,access
+GW-C35-0,ISP-C35-0,transit
+GW-C35-0,ISP-C35-1,transit
+GW-C35-0,ISP-C35-2,transit
+GW-C35-0,ISP-C35-3,transit
+ISP-C35-0,ENT-C35-0-0,access
+ISP-C35-0,ENT-C35-0-1,access
+ISP-C35-0,HOM-C35-0-0,access
+ISP-C35-0,MOB-C35-0-0,access
+ISP-C35-0,ENT-C35-2-1,access
+ISP-C35-1,ENT-C35-1-0,access
+ISP-C35-1,ENT-C35-1-1,access
+ISP-C35-1,HOM-C35-1-0,access
+ISP-C35-1,MOB-C35-1-0,access
+ISP-C35-1,ENT-C35-3-1,access
+ISP-C35-2,ENT-C35-2-0,access
+ISP-C35-2,ENT-C35-2-1,access
+ISP-C35-2,HOM-C35-2-0,access
+ISP-C35-2,MOB-C35-2-0,access
+ISP-C35-3,ENT-C35-3-0,access
+ISP-C35-3,ENT-C35-3-1,access
+ISP-C35-3,UNI-C35-3-0,access
+ISP-C35-3,HOM-C35-3-0,access
+ISP-C35-3,MOB-C35-3-0,access
+GW-C36-1,ISP-C36-0,transit
+GW-C36-1,ISP-C36-1,transit
+GW-C36-1,ISP-C36-2,transit
+GW-C36-1,ISP-C36-3,transit
+GW-C36-2,ISP-C36-2,transit
+GW-C36-2,ISP-C36-3,transit
+ISP-C36-0,ENT-C36-0-0,access
+ISP-C36-0,ENT-C36-0-1,access
+ISP-C36-0,HOM-C36-0-0,access
+ISP-C36-0,MOB-C36-0-0,access
+ISP-C36-0,ENT-C36-2-0,access
+ISP-C36-1,ENT-C36-1-0,access
+ISP-C36-1,ENT-C36-1-1,access
+ISP-C36-1,HOM-C36-1-0,access
+ISP-C36-1,MOB-C36-1-0,access
+ISP-C36-1,ENT-C36-2-1,access
+ISP-C36-2,ENT-C36-2-0,access
+ISP-C36-2,ENT-C36-2-1,access
+ISP-C36-2,HOM-C36-2-0,access
+ISP-C36-2,MOB-C36-2-0,access
+ISP-C36-3,ENT-C36-3-0,access
+ISP-C36-3,ENT-C36-3-1,access
+ISP-C36-3,HOM-C36-3-0,access
+ISP-C36-3,MOB-C36-3-0,access
+GW-C37-0,ISP-C37-0,transit
+GW-C37-0,ISP-C37-1,transit
+GW-C37-1,ISP-C37-0,transit
+GW-C37-1,ISP-C37-1,transit
+GW-C37-1,ISP-C37-2,transit
+ISP-C37-0,ENT-C37-0-0,access
+ISP-C37-0,ENT-C37-0-1,access
+ISP-C37-0,HOM-C37-0-0,access
+ISP-C37-0,MOB-C37-0-0,access
+ISP-C37-0,ENT-C37-2-1,access
+ISP-C37-1,ENT-C37-1-0,access
+ISP-C37-1,ENT-C37-1-1,access
+ISP-C37-1,UNI-C37-1-0,access
+ISP-C37-1,HOM-C37-1-0,access
+ISP-C37-1,MOB-C37-1-0,access
+ISP-C37-2,ENT-C37-2-0,access
+ISP-C37-2,ENT-C37-2-1,access
+ISP-C37-2,HOM-C37-2-0,access
+ISP-C37-2,MOB-C37-2-0,access
+GW-C38-0,ISP-C38-0,transit
+GW-C38-0,ISP-C38-1,transit
+GW-C38-0,ISP-C38-2,transit
+ISP-C38-0,ENT-C38-0-0,access
+ISP-C38-0,ENT-C38-0-1,access
+ISP-C38-0,HOM-C38-0-0,access
+ISP-C38-0,MOB-C38-0-0,access
+ISP-C38-0,ENT-C38-1-1,access
+ISP-C38-0,ENT-C38-2-0,access
+ISP-C38-1,ENT-C38-1-0,access
+ISP-C38-1,ENT-C38-1-1,access
+ISP-C38-1,HOM-C38-1-0,access
+ISP-C38-1,MOB-C38-1-0,access
+ISP-C38-2,ENT-C38-2-0,access
+ISP-C38-2,ENT-C38-2-1,access
+ISP-C38-2,UNI-C38-2-0,access
+ISP-C38-2,HOM-C38-2-0,access
+ISP-C38-2,MOB-C38-2-0,access
+GW-C39-0,ISP-C39-0,transit
+GW-C39-0,ISP-C39-3,transit
+GW-C39-1,ISP-C39-2,transit
+GW-C39-2,ISP-C39-1,transit
+GW-C39-2,ISP-C39-2,transit
+ISP-C39-0,ENT-C39-0-0,access
+ISP-C39-0,ENT-C39-0-1,access
+ISP-C39-0,HOM-C39-0-0,access
+ISP-C39-0,MOB-C39-0-0,access
+ISP-C39-0,ENT-C39-3-1,access
+ISP-C39-1,ENT-C39-1-0,access
+ISP-C39-1,ENT-C39-1-1,access
+ISP-C39-1,UNI-C39-1-0,access
+ISP-C39-1,HOM-C39-1-0,access
+ISP-C39-1,MOB-C39-1-0,access
+ISP-C39-2,ENT-C39-2-0,access
+ISP-C39-2,ENT-C39-2-1,access
+ISP-C39-2,HOM-C39-2-0,access
+ISP-C39-2,MOB-C39-2-0,access
+ISP-C39-3,ENT-C39-3-0,access
+ISP-C39-3,ENT-C39-3-1,access
+ISP-C39-3,UNI-C39-3-0,access
+ISP-C39-3,HOM-C39-3-0,access
+ISP-C39-3,MOB-C39-3-0,access

@@ -1,0 +1,2 @@
+runs,p_escape,p_major,p_reached_cloud,p_other_region,median_h_to_escape,median_h_to_first_cloud,median_peak_hosts,median_day_of_peak,median_hosts_ever,mean_hosts_ever,median_nets_ever,share_transfers_interrupted,share_active_day30,eligible_hosts,eligible_networks
+300,0.92,0.92,0.92,0.92,18.833333333333332,20.166666666666664,697.0,4.84375,1705.0,1568.68,106.0,0.10374332773698564,0.8733333333333333,1734,120

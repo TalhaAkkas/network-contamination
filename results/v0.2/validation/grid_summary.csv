@@ -1,0 +1,4 @@
+m_delta,m_eps,runs,p_escape,p_major,p_reached_cloud,p_other_region,median_h_to_escape,median_h_to_first_cloud,median_peak_hosts,median_day_of_peak,median_hosts_ever,mean_hosts_ever,median_nets_ever,share_transfers_interrupted,share_active_day30,eligible_hosts,eligible_networks
+4.0,1.0,400,0.795,0.53,0.7925,0.7875,19.5,22.166666666666664,15.0,3.315972222222222,81.5,445.23,14.0,0.057251989389920425,0.085,1734,120
+8.0,1.0,400,0.5325,0.0775,0.5125,0.5125,18.666666666666664,20.333333333333332,3.5,0.4305555555555555,6.0,14.0925,2.0,0.0514399565296142,0.0,1734,120
+16.0,1.0,400,0.255,0.0025,0.2275,0.225,14.5,14.333333333333332,1.0,0.0,1.0,3.73,1.0,0.03873239436619718,0.0,1734,120

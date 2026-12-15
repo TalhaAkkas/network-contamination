@@ -1,0 +1,7 @@
+formula_cases 32
+formula_abs_z_gt_3 1
+formula_max_abs_z 3.10
+endemic_sets 200
+endemic_solutions 1600
+endemic_converged 1600
+endemic_max_distance 3.235e-11

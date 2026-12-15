@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or these results, please cite the manuscript below."
+title: "Network Contamination: simulation code and results"
+authors:
+  - family-names: "Büyükakkaşlar"
+    given-names: "M. Talha"
+    affiliation: "Department of Computer Engineering, İstanbul Ticaret University, İstanbul, Türkiye"
+    email: "talhakkas@gmail.com"
+license: MIT
+repository-code: "https://github.com/OWNER/network-contamination"
+preferred-citation:
+  type: unpublished
+  title: "Network Contamination: Copy Time and the Spread Threshold of Self-Replicating AI Agents"
+  authors:
+    - family-names: "Büyükakkaşlar"
+      given-names: "M. Talha"
+  year: 2026
+  notes: "Manuscript under review."
