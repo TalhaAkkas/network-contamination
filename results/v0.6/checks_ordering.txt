@@ -1,0 +1,9 @@
+sample 20000
+holds	serial <= source-dependent, lost
+holds	source-dependent, lost <= self-contained, lost
+holds	source-dependent, lost <= source-dependent, resumable
+holds	self-contained, lost <= beta/delta
+holds	source-dependent, resumable <= beta/delta
+holds	serial <= 1/(exp(delta*tau)-1)
+holds	serial subcritical whenever delta*tau >= ln 2
+points with delta*tau >= ln 2	3660

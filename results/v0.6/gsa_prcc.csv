@@ -1,0 +1,6 @@
+mechanics,beta/delta,delta*tau,eps*tau,nu/delta
+"self-contained, resumable or not interrupted",1.0,nan,nan,nan
+"self-contained, lost",0.958484580410289,nan,-0.7414780753424354,nan
+"source-dependent, resumable",0.9437336556481652,-0.6896407780128182,-0.312566050706871,0.20188208895084947
+"source-dependent, lost",0.917528819217515,-0.6139670461196972,-0.6085013831371839,nan
+"serial, source-dependent, lost",0.7191893513395057,-0.830707329191587,-0.4396541280743839,nan

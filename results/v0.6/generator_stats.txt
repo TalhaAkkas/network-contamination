@@ -1,0 +1,25 @@
+quantity                     reference     mean    min    max   (200 generated graphs)
+e_DC-DC                             24     24.0     24     24
+e_DC-ISP                            72     63.6     45     79
+e_DC-IXP                            58     58.0     58     58
+e_DC-T1                             24     24.0     24     24
+e_GW-ISP                           162    161.1    143    184
+e_GW-T2                            126    132.6     99    158
+e_ISP-IXP                           29     31.8     22     45
+e_ISP-STUB                         614    618.8    544    678
+e_IXP-T2                            37     36.2     31     42
+e_T1-T1                            105    105.0    105    105
+e_T1-T2                             58     58.0     58     58
+edges                             1309   1313.1   1219   1411
+n_DC                                24     24.0     24     24
+n_GW                                76     77.9     62     91
+n_ISP                              126    126.9    113    138
+n_IXP                               16     16.0     16     16
+n_T1                                15     15.0     15     15
+n_T2                                29     29.0     29     29
+n_enterprise                       213    215.4    191    235
+n_enterprise GPU                    39     38.6     24     54
+n_home                             126    126.9    113    138
+n_mobile/IoT                       126    126.9    113    138
+n_university                        57     57.1     42     73
+nodes                              847    853.8    785    918

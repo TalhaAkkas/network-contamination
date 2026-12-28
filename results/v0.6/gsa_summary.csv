@@ -1,0 +1,8 @@
+mechanics,share_supercritical,median_R0
+"self-contained, resumable or not interrupted",1.0,9.999745670794658
+"self-contained, lost",0.918,6.858592408804341
+"source-dependent, resumable",0.89295,5.946820459662211
+"source-dependent, lost",0.8392,4.725177863034477
+"serial, source-dependent, lost",0.6855,2.095797214816267
+classification depends on the mechanics (largest R0 > 1 >= smallest R0),0.3145,nan
+supercritical under every mechanics,0.6855,nan

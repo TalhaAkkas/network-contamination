@@ -1,0 +1,5 @@
+partial_cases 16
+partial_max_abs_z 1.6
+partial_abs_z_gt_3 0
+gsa_sample 20000
+ordering_violations 0
